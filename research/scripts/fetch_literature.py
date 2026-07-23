@@ -29,14 +29,24 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def fetch_json(url: str) -> Optional[dict]:
-    """Faz uma requisição HTTP e retorna o JSON."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as response:
-            return json.load(response)
-    except Exception as exc:
-        logger.warning(f"Failed to fetch {url}: {exc}")
-        return None
+    retries = 3
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # Rate limit exceeded
+                wait_time = 2 ** attempt  # Expo. backoff: 2s, 4s, 8s...
+                logger.warning(f"Rate limit hit (429). Waiting {wait_time}s before retry...")
+                time.sleep(wait_time)
+            else:
+                logger.error(f"HTTPError {e.code} while fetching {url}: {e}")
+                return None
+        except Exception as exc:
+            logger.error(f"Failed to fetch {url}: {exc}")
+            return None
+    return None  # Failed after retries
 
 
 def normalize_title(title: Optional[str]) -> str:
@@ -95,6 +105,7 @@ def extract_semantic_scholar(query: str, rows: int = 20) -> List[Dict[str, objec
         f"&limit={rows}"
     )
     logger.info(f"Querying Semantic Scholar: {url}")
+    time.sleep(3)
     payload = fetch_json(url)
     if not payload:
         logger.warning("Semantic Scholar returned no data or failed to load.")
