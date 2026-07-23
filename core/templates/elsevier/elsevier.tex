@@ -1,0 +1,210 @@
+%% Estrutura de Template Expandida para o periódico 'Information Systems' (Elsevier)
+%% Baseado na classe elsarticle
+
+%! TEX root = elsevier.tex
+
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+
+%% Pacotes úteis frequentemente usados em artigos de Sistemas de Informação
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{booktabs} %% Para tabelas mais bonitas e profissionais (\toprule, \midrule, \bottomrule)
+\usepackage{hyperref} %% Para links clicáveis
+\usepackage{url}
+
+\journal{Information Systems}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Título do seu Artigo: Um Estudo sobre Sistemas de Informação} 
+
+\author[inst1]{Seu Nome\corref{cor1}}
+\ead{seu.email@universidade.edu}
+\cortext[cor1]{Autor correspondente}
+
+\author[inst2]{Nome do Coautor}
+\ead{coautor@empresa.com}
+
+\affiliation[inst1]{organization={Nome da sua Universidade / Departamento},
+            addressline={Rua Exemplo, 123}, 
+            city={São Paulo},
+            postcode={00000-000}, 
+            state={SP},
+            country={Brasil}}
+
+\affiliation[inst2]{organization={Nome da Instituição do Coautor},
+            addressline={Avenida Pesquisa, 456}, 
+            city={Rio de Janeiro},
+            postcode={11111-111}, 
+            state={RJ},
+            country={Brasil}}
+
+\begin{abstract}
+%% O resumo deve ter geralmente entre 150 e 250 palavras.
+%% Dica estrutural para o Abstract: 
+%% 1. Contexto/Problema
+%% 2. Lacuna na literatura
+%% 3. Proposta/Metodologia do artigo
+%% 4. Principais resultados
+%% 5. Conclusão/Impacto
+Este é o texto do seu resumo. Aqui você deve apresentar de forma concisa o problema de pesquisa, a abordagem metodológica adotada, os principais resultados obtidos e as conclusões do seu trabalho no contexto de Sistemas de Informação.
+\end{abstract}
+
+%% Highlights (Destaques da pesquisa - obrigatório para Elsevier)
+%% De 3 a 5 bullet points curtos (máximo de 85 caracteres por item, incluindo espaços)
+\begin{highlights}
+\item Identificação de um novo paradigma em arquitetura de Sistemas de Informação.
+\item Proposta de um framework escalável para processamento de dados.
+\item Avaliação empírica demonstrando melhoria de 20\% na performance.
+\item Análise de impacto na usabilidade de sistemas legados.
+\end{highlights}
+
+\begin{keyword}
+%% Insira de 4 a 6 palavras-chave
+Sistemas de Informação \sep Arquitetura de Software \sep Banco de Dados \sep Avaliação de Desempenho
+\end{keyword}
+
+\end{frontmatter}
+
+%% =======================================================
+%% INÍCIO DO CORPO DO ARTIGO
+%% =======================================================
+
+\section{Introdução}
+\label{sec:introducao}
+
+A introdução deve contextualizar o problema abordado. Em artigos de Sistemas de Informação, é fundamental deixar claro:
+1. Qual é o contexto prático e teórico?
+2. Qual é o problema específico que está sendo resolvido?
+3. Por que as soluções atuais não são suficientes?
+4. Quais são as **contribuições específicas** deste artigo?
+
+Você pode listar suas contribuições da seguinte forma:
+\begin{itemize}
+    \item Propomos um novo framework focado na eficiência de dados.
+    \item Conduzimos um experimento extensivo usando o dataset X.
+    \item Disponibilizamos o código-fonte para reprodutibilidade.
+\end{itemize}
+
+O restante do artigo está organizado da seguinte forma: a Seção \ref{sec:trabalhos_relacionados} discute a literatura relacionada. A Seção \ref{sec:metodologia} apresenta a solução proposta...
+
+\section{Trabalhos Relacionados (ou Revisão de Literatura)}
+\label{sec:trabalhos_relacionados}
+
+Nesta seção, você deve situar o seu trabalho em relação ao estado da arte. Agrupe as referências por temas e explique por que a sua abordagem difere ou melhora o que já existe na literatura. 
+
+Um exemplo de citação usando o padrão de autor-ano: Conforme argumentado por \citet{lamport94}, a preparação de documentos pode ser complexa. Outros estudos focaram em ferramentas de apoio à decisão \citep{lamport94}.
+
+
+\section{Arquitetura / Metodologia Proposta}
+\label{sec:metodologia}
+
+Aqui é onde você detalha o "miolo" da sua pesquisa. Dependendo do seu estudo, esta seção pode se chamar "Modelo Proposto", "Arquitetura do Sistema" ou "Metodologia de Pesquisa".
+
+\subsection{Modelagem Matemática ou Definições}
+\label{subsec:modelagem}
+
+Se o seu sistema possui formulações, você pode usar equações matemáticas. Por exemplo, a função de custo computacional é definida na Equação \ref{eq:custo}:
+
+\begin{equation}
+\label{eq:custo}
+C(x) = \sum_{i=1}^{n} (x_i + \alpha \cdot \beta)
+\end{equation}
+
+\subsection{Design do Sistema}
+Descreva os módulos do sistema. Você pode usar figuras para apresentar a arquitetura (Diagramas de Blocos, UML, etc.). Veja a Figura \ref{fig:arquitetura} para um exemplo de inserção.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.5\textwidth]{example-image-a}
+\caption{Diagrama da Arquitetura do Sistema Proposto.}
+\label{fig:arquitetura}
+\end{figure}
+
+
+\section{Implementação e Configuração Experimental}
+\label{sec:experimentos}
+
+Em periódicos como o \textit{Information Systems}, o rigor experimental é muito importante. 
+\begin{itemize}
+    \item Como o sistema foi implementado? (Linguagens, frameworks, banco de dados).
+    \item Quais datasets foram utilizados?
+    \item Quais são as métricas de avaliação (Tempo de execução, Precisão, Recall, etc.)?
+    \item Qual foi a configuração de hardware/software?
+\end{itemize}
+
+
+\section{Avaliação e Resultados (Resultados e Discussão)}
+\label{sec:resultados}
+
+Apresente os dados que validam sua proposta. Tabelas são excelentes para comparar seus resultados com baselines da literatura (veja a Tabela \ref{tab:resultados}).
+
+\begin{table}[htbp]
+\centering
+\caption{Comparação de Desempenho entre a Abordagem Proposta e Baselines}
+\label{tab:resultados}
+\begin{tabular}{l c c r}
+\toprule
+\textbf{Método} & \textbf{Precisão} & \textbf{Recall} & \textbf{Tempo (ms)} \\
+\midrule
+Método Tradicional & 75.4\% & 70.1\% & 1200 \\
+Baseline Recente   & 82.1\% & 80.5\% & 850 \\
+\textbf{Nossa Proposta} & \textbf{89.3\%} & \textbf{88.0\%} & \textbf{420} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Após apresentar os dados, \textbf{discuta-os}. Por que o seu método foi melhor? Em quais cenários ele falhou?
+
+
+\section{Ameaças à Validade (ou Limitações)}
+\label{sec:limitacoes}
+
+*Esta é uma seção muito valorizada por revisores de periódicos de alto impacto.* Discuta abertamente as limitações do seu estudo:
+\begin{itemize}
+    \item \textbf{Validade Interna:} Houve algum viés na coleta de dados?
+    \item \textbf{Validade Externa:} Os resultados podem ser generalizados para outras empresas/sistemas?
+\end{itemize}
+
+
+\section{Conclusões e Trabalhos Futuros}
+\label{sec:conclusao}
+
+Resuma os principais achados do artigo. Reforce como o seu trabalho respondeu à pergunta de pesquisa levantada na Introdução. Em seguida, indique 2 a 3 direções reais para pesquisas futuras que possam expandir este trabalho.
+
+
+%% =======================================================
+%% ELEMENTOS FINAIS (Agradecimentos, Apêndices, Referências)
+%% =======================================================
+
+\section*{Declaração de Conflito de Interesses}
+Os autores declaram não possuir conflitos de interesse financeiros ou pessoais que possam ter influenciado o trabalho relatado neste artigo.
+
+\section*{Agradecimentos}
+Agradecimentos a agências de fomento (ex: CAPES, CNPq, FAPESP), indicando o número do processo quando aplicável.
+
+%% Apêndices (Opcional)
+\appendix
+\section{Detalhes Adicionais do Algoritmo}
+\label{apendice:A}
+Coloque aqui demonstrações longas, detalhes extras de algoritmos ou questionários aplicados (se for uma pesquisa empírica) que atrapalhariam a fluidez da leitura do texto principal.
+
+%% Referências Bibliográficas
+%% Se você usa um arquivo .bib separado (RECOMENDADO), descomente as duas linhas abaixo e comente o bloco \begin{thebibliography}
+%% \bibliographystyle{elsarticle-harv} 
+%% \bibliography{suas_referencias} % Nome do seu arquivo .bib (sem a extensão)
+
+\begin{thebibliography}{00}
+
+\bibitem[Lamport(1994)]{lamport94}
+  Leslie Lamport,
+  \textit{\LaTeX: a document preparation system},
+  Addison Wesley, Massachusetts,
+  2nd edition,
+  1994.
+
+\end{thebibliography}
+
+\end{document}
