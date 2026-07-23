@@ -218,3 +218,58 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project specifics
+research/data/
+research/docs/
+
+# latex
+## Archivos auxiliares principales de latex/pdflatex
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+.*.lb
+
+## Sincronización y herramientas de compilación (indispensable para editores modernos)
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+*.pdfsync
+
+## Gestión de bibliografía (BibTeX / BibLaTeX / Biber)
+*.bbl
+*.bcf
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+
+## Documentos intermedios y formatos alternativos
+*.dvi
+*.xdv
+*-converted-to.*
+
+## Paquetes específicos (Beamer, Minted, etc.)
+*.nav
+*.pre
+*.snm
+*.vrb
+_minted*
+*.pyg
+
+## Respaldos y archivos de editores comunes
+*.bak
+*.sav
+*.swp
+*~
+.texpadtmp/
