@@ -67,7 +67,7 @@ def extract_crossref(query: str, rows: int = 20) -> List[Dict[str, object]]:
         
         year = None
         if isinstance(published, dict):
-            year = published.get("date-parts", [[None]])[0][n]
+            year = published.get("date-parts", [[None]])[0][0]
         
         doi = item.get("DOI", "")
         results.append({
@@ -95,7 +95,6 @@ def extract_semantic_scholar(query: str, rows: int = 20) -> List[Dict[str, objec
         f"&limit={rows}"
     )
     logger.info(f"Querying Semantic Scholar: {url}")
-    
     payload = fetch_json(url)
     if not payload:
         logger.warning("Semantic Scholar returned no data or failed to load.")
