@@ -1,0 +1,1074 @@
+====================================================================================================
+PDFS AUSENTES — 107 dos 131 registros que seguem para triagem de full text
+====================================================================================================
+
+Gerado a partir de  research/results/16_clusters/16_clustered.csv  (etapa 16, 2026-09-28).
+Corpus: 84 aprovados para full text + 47 indecisos. Excluidos os 69 ja rejeitados na etapa 14.
+
+O que conta como "ausente": o arquivo PDF nao esta em disco em lugar nenhum do projeto.
+Metadados de PDF (DOI, autores, venue via Crossref/OpenAlex, coluna "PDF Coherence") NAO contam —
+sao ficha bibliografica, nao o artigo. 96 dos 131 tem metadado; apenas 24 tem arquivo.
+
+----------------------------------------------------------------------------------------------------
+SITUACAO
+----------------------------------------------------------------------------------------------------
+  Total de registros no corpus ............ 131
+  Com PDF em disco .......................  24   (19 aprovados, 5 indecisos)
+  SEM PDF (esta lista) .................... 107   (65 aprovados, 42 indecisos)
+
+  Onde os 48 arquivos do projeto estao: research/sources/<base>/documents/  (48 arquivos, 94 MB)
+  research/articles/baseline/ esta VAZIA. Os 38 registros com "PDF Path" gravado apontam
+  para arquivos inexistentes ali — 50,2 MB que estavam la em setembro e nao estao mais.
+  Nao ha backup: research.7z (82 MB) e um espelho do estado ja vazio; artigos.zip contem
+  13 PDFs de trabalhos de referencia, que nao pertencem ao corpus.
+
+  Dos 107: 20 tem caminho gravado utilizavel (so falta re-materializar o arquivo),
+  59 ja foram tentados em 2026-09-07 e falharam em todas as fontes, e 34 nunca chegaram
+  ao checkpoint (17 sao arXiv, que costuma vir sem DOI).
+
+----------------------------------------------------------------------------------------------------
+RESUMO POR CLUSTER
+----------------------------------------------------------------------------------------------------
+  cluster  sem PDF  aprovados  indecisos   tema
+  C01         21         11         10   interfaces conversacionais, prompts, NL-to-query, benchmark
+  C02         20         13          7   enriquecimento semantico do log e predicao (next activity/timestamp)
+  C03         18          8         10   automacao, ferramentas (PM4Py/CPN) e estudos de caso de dominio
+  C04         15          9          6   geracao de modelo, raciocinio, constraints e explicacao
+  C05         13         11          2   extracao de event log a partir de texto nao estruturado
+  C06          9          6          3   deteccao de anomalias e qualidade de log
+  C07          8          7          1   conformidade assistida por LLM em processos medicos
+  C08          3          0          3   residual: CPN, automatos, decisao e arquitetura
+
+  C07 nao tem NENHUM PDF: os 8 registros do grupo de conformidade medica estao inacessiveis.
+  C05 e C03 tambem estao quase inteiros sem arquivo.
+
+----------------------------------------------------------------------------------------------------
+ACAO SUGERIDA, EM ORDEM DE RETORNO
+----------------------------------------------------------------------------------------------------
+  1. Re-materializar os 20 com "PDF Path" gravado e cujo arquivo sumiu de baseline/.
+     Nao exige nova busca: o caminho e o hash ja estao no CSV.
+  2. Copiar os 6 arquivos que existem em sources/ mas nao foram registrados no CSV.
+     ( Sao registros com PDF em disco que a etapa 16 contou como ausentes.)
+  3. Rodar o s04 para os 87 restantes, por acesso legal (Unpaywall / Semantic Scholar /
+     OpenAlex).  Em 2026-09-07 as quatro fontes ja foram tentadas — Unpaywall 278x,
+     Semantic Scholar 276x, Sci-Hub 269x, OpenAlex 171x — e 269 registros falharam com
+     "All sources exhausted". Sci-Hub foi tentado e rendeu 0 PDFs; o projeto decidiu
+     nao usa-lo, entao a proxima rodada deve ser so pelas tres fontes legais.
+  4. Para os 17 arXiv sem DOI: baixar direto do arXiv, que quase sempre tem o PDF livre.
+  5. Se o paywall travar a triagem, registrar exclusao por estudo com motivo, como o PRISMA
+     exige — nao deixar a ausencia de PDF virar exclusao silenciosa.
+
+====================================================================================================
+LISTA
+====================================================================================================
+
+####################################################################################################
+# C01  —  21 sem PDF  |  interfaces conversacionais, prompts, NL-to-query, benchmark
+####################################################################################################
+
+[  1] C01 · APROVADO · 2027 · EXPERT SYSTEMS WITH APPLICATIONS
+      Leveraging large language models for agentic process analytics assistants: Assessing accuracy in
+      process mining tasks
+      autores: Reis; D; Caldeira; J; Jesus; M
+      DOI  : 10.1016/j.eswa.2026.133347
+      fontes: Web of Science · publisher: PERGAMON-ELSEVIER SCIENCE LTD · citacoes: 1
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/edd429db7cd1.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[  2] C01 · APROVADO · 2026 · Lecture Notes in Networks and Systems
+      Applying Text-to-SQL in Process Mining: Leveraging Natural Language for Data Insights
+      autores: Yamate B.Y.; Neubauer T.R.; Fantinato M.; Peres S.M.
+      DOI  : 10.1007/978-3-032-01130-5_16
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105023050207?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[  3] C01 · INDECISO · 2025 · CEUR Workshop Proceedings
+      A Proposal For Handling Query Ambiguity For Process Mining Tasks
+      autores: Das Neves L.F.; Zerva C.; Gianola A.
+      DOI  : (sem DOI)
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105038666391?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[  4] C01 · APROVADO · 2025 · IJCAI International Joint Conference on Artificial Intelligence
+      Are Large Language Models Fluent in Declarative Process Mining?
+      autores: Fionda V.; Ielo A.; Ricca F.
+      DOI  : 10.24963/ijcai.2025/501
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105021812723?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/cbfccf82a416.pdf
+      tentativa 2026-09-07: success via unpaywall [arquivo ausente em disco]
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[  5] C01 · INDECISO · 2025 · CEUR Workshop Proceedings
+      ClustXRAI: Interactive Cluster Exploration and Explanation for Process Mining with Generative AI
+      autores: Werner C.L.; Amling J.; Dormagen C.; Scheele S.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105015613292?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[  6] C01 · APROVADO · 2025 · Lecture Notes in Computer Science
+      Conversationally Actionable Process Model Creation
+      autores: Klievtsova N.; Kampik T.; Mangler J.; Rinderle-Ma S.
+      DOI  : 10.1007/978-3-031-81375-7_3
+      fontes: Scopus · publisher: Scopus · citacoes: 11
+      URL  : https://www.scopus.com/pages/publications/85218932464?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/a126aa308615.pdf
+      tentativa 2026-09-07: success via semantic_scholar [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[  7] C01 · INDECISO · 2025 · Procedia Computer Science
+      Development and Evaluation of an Interactive Web Interface for BPMN Elements Identification from
+      Natural Language Text
+      autores: De Moura V.C.; Rockembach G.R.; Pimenta M.S.; Gasparini I.; Sosa-Sánchez E.; Thom L.H.
+      DOI  : 10.1016/j.procs.2025.02.139
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105001921503?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/0af6d2e5eea1.pdf
+      tentativa 2026-09-07: success via semantic_scholar [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[  8] C01 · APROVADO · 2025 · Journal of Mechanical Engineering
+      Locally Hosted Conversational Process Mining for Production Data via Graph-based Retrieval-
+      Augmented Generation (GraphRAG)
+      autores: Wu S.; Low C.Y.; Yee J.; Stache N.C.; Schmieg T.; Manurung Y.H.P.
+      DOI  : 10.24191/jmeche.v14i1.5757
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105032211390?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/948586bcffff.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[  9] C01 · INDECISO · 2025 · CEUR Workshop Proceedings
+      Process Copilots: Scaling Process Mining Through Conversational Interfaces
+      autores: Ullrich C.; Lata T.; Seeliger A.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105017598450?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 10] C01 · APROVADO · 2025 · Americas Conference on Information Systems, AMCIS 2025
+      Revealing the Unspoken: Using LLMs to Mobilize and Enrich Tacit Knowledge in Event Logs of
+      Knowledge-Intensive Processes
+      autores: Brennig K.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/105025377364?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 11] C01 · APROVADO · 2025 · Proceedings of the Annual Hawaii International Conference on System Sciences
+      Tell Me What to Do: Automatically Generating Process Improvement Suggestions
+      autores: Rochlitzer A.; Leopold H.
+      DOI  : 10.24251/hicss.2025.676
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105005159138?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/8f7f8c086ce9.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 12] C01 · APROVADO · 2024 · Lecture Notes in Business Information Processing
+      Conversational Systems for AI-Augmented Business Process Management
+      autores: Casciani A.; Bernardi M.L.; Cimitile M.; Marrella A.
+      DOI  : 10.1007/978-3-031-59465-6_12
+      fontes: Scopus · publisher: Scopus · citacoes: 30
+      URL  : https://www.scopus.com/pages/publications/85193617258?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 13] C01 · APROVADO · 2024 · 2024 IEEE 8th International Conference on Information and Communication Technology, CICT 2024
+      Enhancing Process Mining through LLMs: A User-Centric Approach
+      autores: Vijay V.; Jayaraman M.; Khaleel M.A.
+      DOI  : 10.1109/cict64037.2024.10899656
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105000627121?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 14] C01 · APROVADO · 2024 · Lecture Notes in Business Information Processing
+      From Data to Actionable Insights: Utilizing AI and Process Mining in Manufacturing Processes
+      autores: Jessen U.; Schroth L.; Mühllechner M.
+      DOI  : 10.1007/978-3-031-70445-1_34
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 5
+      URL  : https://www.scopus.com/pages/publications/85203596007?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 15] C01 · APROVADO · 2024 · 2024 IEEE 8th International Conference on Information and Communication Technology, CICT 2024
+      Leveraging LLMs for Context-Aware Process Mining and Analysis on Multi-Source Data
+      autores: Gopalan S.; Vijay V.; Kalyanaraman S.; Raj D.J.; Sneha V.; Thomas A.N.
+      DOI  : 10.1109/cict64037.2024.10899487
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/105000786574?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 16] C01 · INDECISO · 2024 · arXiv
+      ProcessTBench: An LLM Plan Generation Dataset for Process Mining
+      autores: Andrei Cosmin Redis; Mohammadreza Fani Sani; Bahram Zarrin; Andrea Burattin
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2409.09191
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 17] C01 · INDECISO · 2024 · CEUR Workshop Proceedings
+      Redesigning Business Processes to Reduce Waiting Times Using Large Language Models
+      autores: Lashkevich K.; Milani F.; Avramenko M.; Dumas M.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/85204943536?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 18] C01 · INDECISO · 2024 · CEUR Workshop Proceedings
+      Stakeholder-specific Jargon-based Representation of Multimodal Data within Business Process
+      autores: Gavric A.; Bork D.; Proper H.A.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/85212676330?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 19] C01 · INDECISO · 2024 · Applied System Innovation
+      The Role of ChatGPT in Elevating Customer Experience and Efficiency in Automotive After-Sales
+      Business Processes
+      autores: Sliż P.
+      DOI  : 10.3390/asi7020029
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 12
+      URL  : https://www.scopus.com/pages/publications/85191759545?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 20] C01 · INDECISO · 2023 · arXiv
+      Chit-Chat or Deep Talk: Prompt Engineering for Process Mining
+      autores: Urszula Jessen; Michal Sroka; Dirk Fahland
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2307.09909
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 21] C01 · INDECISO · 2022 · arXiv
+      A Case for Business Process-Specific Foundation Models
+      autores: Yara Rizk; Praveen Venkateswaran; Vatche Isahagian; Vinod Muthusamy
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2210.14739
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+####################################################################################################
+# C02  —  20 sem PDF  |  enriquecimento semantico do log e predicao (next activity/timestamp)
+####################################################################################################
+
+[ 22] C02 · INDECISO · 2026 · 2026 2nd International Conference on Computational Intelligence Approaches and Applications, ICCIAA 2026 - Proceedings
+      A Systematic Review of Generative AI Applications in Process Mining: Techniques, Challenges, and
+      Future Directions
+      autores: Shahin D.; Yasin E.; Ghaith L.; Aref A.
+      DOI  : 10.1109/icciaa68481.2026.11543805
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105042319270?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 23] C02 · INDECISO · 2026 · arXiv
+      Efficient Online Continual Foundation Model Fine-Tuning for Predictive Process Monitoring
+      autores: Sjoerd van Straten; Marwan Hassani
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2608.28237
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 24] C02 · APROVADO · 2026 · Lecture Notes in Business Information Processing
+      Enhancing Predictive Process Monitoring on Small-Scale Event Logs Using LLMs
+      autores: Padella A.; Frazzetto P.; Navarin N.; de Leoni M.
+      DOI  : 10.1007/978-3-032-02929-4_16
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105015433169?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 25] C02 · APROVADO · 2026 · Information Systems
+      Enhancing next activity prediction in process mining with Retrieval-Augmented Generation
+      autores: Casciani A.; Bernardi M.L.; Cimitile M.; Marrella A.
+      DOI  : 10.1016/j.is.2025.102642
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 5
+      URL  : https://www.scopus.com/pages/publications/105021004061?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/10aaea47091c.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 26] C02 · APROVADO · 2026 · Applied Sciences (Switzerland)
+      GRAG4PM: Graph Retrieval Augmented Generation Framework Adapted for Process Mining
+      autores: Su X.; Liang B.; Li Z.; Dong Y.; Wang J.; Chen F.
+      DOI  : 10.3390/app16105152
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105040144138?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 27] C02 · APROVADO · 2026 · Lecture Notes in Business Information Processing
+      Multimodal Zero-Shot Activity Recognition for Process Mining of Robotic Systems
+      autores: Corradini F.; Pettinari S.; Re B.; Rossi L.; Sampaolo M.
+      DOI  : 10.1007/978-3-032-02936-2_19
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105015641194?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 28] C02 · APROVADO · 2026 · IEEE Access
+      PRISMA: Physically-Aware Reasoning and Intelligent Semantic Mining Architecture for IoT Process
+      Discovery Using Deep Learning and Large Language Models
+      autores: Kodssi I.E.; Sbai H.; Mansour N.A.
+      DOI  : 10.1109/access.2026.3664833
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105030695066?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 29] C02 · APROVADO · 2026 · APIT 2026 - Proceedings of 2026 8th Asia Pacific Information Technology Conference
+      Predicting Benefits from Event Logs using Generative AI
+      autores: Arpasat P.; Premchaiswadi W.
+      DOI  : 10.1145/3796130.3796152
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105044578381?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 30] C02 · APROVADO · 2025 · Computers
+      An Adaptive Multi-Agent Framework for Semantic-Aware Process Mining
+      autores: Su X.; Liang B.; Li Z.; Dong Y.; Wang J.; Chen F.
+      DOI  : 10.3390/computers14110481
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105022902785?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 31] C02 · INDECISO · 2025 · arXiv
+      Domain Adaptation of LLMs for Process Data
+      autores: Rafael Seidi Oyamada; Jari Peeperkorn; Jochen De Weerdt; Johannes De Smedt
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2509.03161
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 32] C02 · APROVADO · 2025 · Lecture Notes in Business Information Processing
+      Enhancement of Low-Level Event Abstraction with Large Language Models (LLMs)
+      autores: Brzychczy E.; Kluza K.; Szała L.
+      DOI  : 10.1007/978-3-031-78666-2_16
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 4
+      URL  : https://www.scopus.com/pages/publications/86000476905?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 33] C02 · APROVADO · 2025 · Lecture Notes in Business Information Processing
+      Enhancing Predictive Process Monitoring Using Semantic Information
+      autores: Yuan J.; Grigori D.; van der Aa H.
+      DOI  : 10.1007/978-3-031-82225-4_22
+      fontes: Scopus · publisher: Scopus · citacoes: 3
+      URL  : https://www.scopus.com/pages/publications/105002055038?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/b9f43704da8e.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 34] C02 · INDECISO · 2025 · arXiv
+      ExOAR: Expert-Guided Object and Activity Recognition from Textual Data
+      autores: Iris Beerepoot; Vinicius Stein Dani; Xixi Lu
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2512.03790
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 35] C02 · APROVADO · 2025 · Proceedings - 2025 7th International Conference on Process Mining, ICPM 2025
+      LLMs that Understand Processes: Instruction-tuning for Semantics-Aware Process Mining
+      autores: Pyrih V.; Rebmann A.; Van Der Aa H.
+      DOI  : 10.1109/icpm66919.2025.11220725
+      fontes: IEEE Xplore; Scopus; arXiv · publisher: Scopus · citacoes: 3
+      URL  : https://www.scopus.com/pages/publications/105024940134?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 36] C02 · APROVADO · 2025 · Proceedings of SPIE - The International Society for Optical Engineering
+      Next timestamp prediction in business process monitoring using large language models
+      autores: Xu Y.; Fang H.
+      DOI  : 10.1117/12.3059952
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105001126079?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 37] C02 · APROVADO · 2025 · Lecture Notes in Business Information Processing
+      Straight Outta Logs: Can Large Language Models Overcome Preprocessing in Next Event Prediction?
+      autores: Brennig K.; Kaltenpoth S.; Müller O.
+      DOI  : 10.1007/978-3-031-78666-2_15
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 4
+      URL  : https://www.scopus.com/pages/publications/86000480130?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 38] C02 · APROVADO · 2024 · Proceedings - 2024 6th International Conference on Process Mining, ICPM 2024
+      Evaluating the Ability of LLMs to Solve Semantics-Aware Process Mining Tasks
+      autores: Rebmann A.; Schmidt F.D.; Glavas G.; Van Der Aa H.
+      DOI  : 10.1109/icpm63005.2024.10680677
+      fontes: Scopus; arXiv · publisher: Scopus · citacoes: 23
+      URL  : https://www.scopus.com/pages/publications/85200165878?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/07d8ba22d173.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 39] C02 · INDECISO · 2024 · Lecture Notes in Business Information Processing
+      LLMs and Process Mining: Challenges in RPA
+      autores: Fani Sani M.; Sroka M.; Burattin A.
+      DOI  : 10.1007/978-3-031-56107-8_29
+      fontes: Scopus · publisher: Scopus · citacoes: 14
+      URL  : https://www.scopus.com/pages/publications/85192197720?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 40] C02 · INDECISO · 2024 · Proceedings - 2024 IEEE International Conference on Software Services Engineering, SSE 2024
+      SWDG: Service Workflow Deep Generation Using Large Language Model and Graph Neural Network
+      autores: Zhu R.; Xiao H.; Hu Q.; Li W.; Wang J.; Bait T.
+      DOI  : 10.1109/sse62657.2024.00032
+      fontes: IEEE Xplore; Scopus; Web of Science · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/85205585316?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 41] C02 · INDECISO · 2024 · CEUR Workshop Proceedings
+      Work Tagger: A Labelling Companion
+      autores: Resinas M.; Goñi-Medina R.; Beerepoot I.; del-Río-Ortega A.; Reijers H.A.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/85207087414?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+####################################################################################################
+# C03  —  18 sem PDF  |  automacao, ferramentas (PM4Py/CPN) e estudos de caso de dominio
+####################################################################################################
+
+[ 42] C03 · APROVADO · 2026 · Engineering, Technology and Applied Science Research
+      An Automating Tendering Performance Interpretation via Process Mining and an LLM-Based Agent
+      autores: Hendrata F.; Vanany I.; Suwignjo P.; Siswanto N.
+      DOI  : 10.48084/etasr.16343
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105037678128?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/89067eb05c51.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 43] C03 · INDECISO · 2026 · 2026 IEEE Jordan Conference on Applied Electrical Engineering and Computing Technologies (AEECT)
+      Bridging Object-Centric Process Mining and LLM-Based Multi-Agent Systems: A Systematic
+      Literature Review
+      autores: Shamieh; Hamza; Aref; Abdullah
+      DOI  : 10.1109/aeect69724.2026.11657849
+      fontes: IEEE Xplore · publisher: IEEE · citacoes: -
+      URL  : https://ieeexplore.ieee.org/document/11657849/
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 44] C03 · APROVADO · 2026 · KST 2026 - 18th International Conference on Knowledge and Smart Technology
+      Extracting Multi-Destination Tourism Flows Using LLM-Driven Process Mining: A Case Study of
+      Structural Shifts in Thai Domestic Travel via Social Media Group Before-, During-, and After
+      COVID-19
+      autores: Chinwicha S.; Krathu W.; Nukoolkit C.; Atiratana N.
+      DOI  : 10.1109/kst67832.2026.11432037
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105036842567?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 45] C03 · INDECISO · 2025 · Engineering Proceedings
+      Bridging the Gap Between Traditional Process Mining and Object-Centric Process Mining †
+      autores: Moumad H.; Radgui M.
+      DOI  : 10.3390/engproc2025112054
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105034216664?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 46] C03 · INDECISO · 2025 · 2025 IEEE International Conference on Machine Learning for Communication and Networking, ICMLCN 2025
+      Evaluation of Integrating LLMs with Telemetry Data from Optical Networks
+      autores: Hernández-Chulde C.; Martínez R.; Casellas R.; Vilalta R.; Muñoz R.
+      DOI  : 10.1109/icmlcn64995.2025.11140531
+      fontes: IEEE Xplore; Scopus; Web of Science · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105016787393?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 47] C03 · APROVADO · 2025 · International Conference on Computer and Applications, ICCA 2025 - Proceedings
+      Integration of LLM and RAG to Enhance Process Mining for Open Library Book Loans
+      autores: Juliaman Y.S.; Prima Kurniati A.
+      DOI  : 10.1109/icca66035.2025.11430774
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105036977183?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 48] C03 · APROVADO · 2025 · Lecture Notes in Business Information Processing
+      Providing Domain Knowledge for Process Mining with ReWOO-Based Agents
+      autores: Vogt M.W.; van der Putten P.; Reijers H.A.
+      DOI  : 10.1007/978-3-031-82225-4_49
+      fontes: Scopus · publisher: Scopus · citacoes: 3
+      URL  : https://www.scopus.com/pages/publications/105002027734?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/5fec5e0379c8.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 49] C03 · APROVADO · 2025 · Proceedings - 2025 IEEE 49th Annual Computers, Software, and Applications Conference, COMPSAC 2025
+      Reimagining Business Processes with Large Language Models
+      autores: Chemingui H.
+      DOI  : 10.1109/compsac65507.2025.00162
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105016235684?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 50] C03 · INDECISO · 2025 · 11th International Conference on Leading Edge Manufacturing in 21st Century, LEM 2025
+      Toward Reusable Engineering Knowledge: Generalizing Processes in Digital Triplet Environments
+      with LLMs
+      autores: Kawashima R.; Umeda Y.; Kondoh S.; Nishio M.; Makino K.; Ma G.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105039153660?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 51] C03 · INDECISO · 2025 · Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)
+      Unlocking Sustainability Compliance: Characterizing the EU Taxonomy for Business Process
+      Management
+      autores: Klessascheck F.; Fahrenkrog-Petersen S.A.; Mendling J.; Pufahl L.
+      DOI  : 10.1007/978-3-031-78338-8_18
+      fontes: Scopus; Web of Science; arXiv · publisher: Scopus · citacoes: 8
+      URL  : https://www.scopus.com/pages/publications/85219212297?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 52] C03 · INDECISO · 2025 · Journal of Computer Science
+      Utilizing Large Language Models in Business ProcessManagement: Applications and Challenges
+      autores: Wahab M.B.A.; Mazen S.A.; Helal I.M.A.
+      DOI  : 10.3844/jcssp.2025.1921.1932
+      fontes: Scopus · publisher: Scopus · citacoes: 3
+      URL  : https://www.scopus.com/pages/publications/105023963874?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/89bb44b2c268.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 53] C03 · INDECISO · 2024 · CEUR Workshop Proceedings
+      Building Process Mining Dashboards Manually or AI-assisted with Celonis Views
+      autores: Ullrich C.; Lata T.; Benton G.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/85207083140?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 54] C03 · APROVADO · 2024 · Lecture Notes in Business Information Processing
+      IPMD: Intentional Process Model Discovery from Event Logs
+      autores: Elali R.; Kornyshova E.; Deneckère R.; Salinesi C.
+      DOI  : 10.1007/978-3-031-59468-7_5
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/85193606358?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 55] C03 · INDECISO · 2024 · CEUR Workshop Proceedings
+      Journey-to-Process Analytics: Fusing Experience with Operations Data
+      autores: Rochlitzer A.; Meindl M.; Hadian R.; Hakomaki ii G.; Leopold H.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/85207049273?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 56] C03 · APROVADO · 2024 · CEUR Workshop Proceedings
+      Measuring, Analyzing and Managing Process Complexity (Extended Abstract)
+      autores: Vidgof M.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/85204999581?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 57] C03 · INDECISO · 2024 · arXiv
+      PM4Py.LLM: a Comprehensive Module for Implementing PM on LLMs
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2404.06035
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 58] C03 · APROVADO · 2024 · International Conference on ICT and Knowledge Engineering
+      Process Mining Techniques Utilizing ChatGPT: A Comparative Analysis with Disco Software on Call
+      Center Log Data
+      autores: Palangsantikul P.; Kungcharoen K.; Narksarp W.; Premchaiswadi W.
+      DOI  : 10.1109/ictke62841.2024.10787195
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/85215094144?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 59] C03 · INDECISO · 2024 · arXiv
+      WISE: Unraveling Business Process Metrics with Domain Knowledge
+      autores: Urszula Jessen; Dirk Fahland
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2410.04387
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+####################################################################################################
+# C04  —  15 sem PDF  |  geracao de modelo, raciocinio, constraints e explicacao
+####################################################################################################
+
+[ 60] C04 · APROVADO · 2026 · Lecture Notes in Computer Science
+      Automatic Generation of ABM Narratives Using Simulation Traces and LLM
+      autores: Arnejo Z.; Gaudou B.; Saqalli M.; Bantayan N.
+      DOI  : 10.1007/978-3-032-16328-8_3
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105030331338?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/f9c0c3d815f4.pdf
+      tentativa 2026-09-07: success via unpaywall [arquivo ausente em disco]
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 61] C04 · APROVADO · 2026 · arXiv
+      Building a Process-Modeling Tool using Agentic AI: An Experience Report on PM4Py-UCM
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2607.28825
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 62] C04 · APROVADO · 2026 · Lecture Notes in Computer Science
+      Evaluation of an Architecture for an LLM-Based Analytics System for Exploratory Process Mining
+      autores: Sulzer T.; Völzer H.; Weber B.
+      DOI  : 10.1007/978-3-032-28117-3_8
+      fontes: Scopus; Springer Nature · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105041817975?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 63] C04 · APROVADO · 2026 · Decision Support Systems
+      Extracting declarative constraints for process modeling from natural language descriptions with
+      large language models
+      autores: Park G.; Kofferath J.; Cho M.
+      DOI  : 10.1016/j.dss.2026.114627
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105029016309?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 64] C04 · APROVADO · 2026 · Lecture Notes in Business Information Processing
+      FIDES: A Neuro-Symbolic Conversational Tool for Faithful Production Process Intelligence
+      autores: Casciani A.; Italia F.; Lestingi L.; Marinacci M.; Marrella A.; Matta A.
+      DOI  : 10.1007/978-3-032-27997-2_22
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105041810035?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 65] C04 · INDECISO · 2026 · arXiv
+      M2-PALE: A Framework for Explaining Multi-Agent MCTS--Minimax Hybrids via Process Mining and
+      LLMs
+      autores: Yiyu Qian; Liyuan Zhao; Tim Miller
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2604.14687
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 66] C04 · INDECISO · 2026 · 2026 2nd International Conference on Emerging and Intelligent Technologies and Systems, EITS 2026
+      Transparent AI Feedback via Process-Aware Modeling: An Educational Middleware Approach
+      autores: Ardimento P.; Scalera M.; Scalera M.
+      DOI  : 10.1109/eits70066.2026.11609624
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105046448535?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 67] C04 · APROVADO · 2025 · IEEE International Conference on Innovate for Humanitarian: Tech Solutions for Global Challenge, ICIH 2025
+      AI- Powered Workflow Visualization from PDF Documents through LLM- Driven Automation
+      autores: Jain M.; Dubey J.; Bhadoriya A.
+      DOI  : 10.1109/icih67754.2025.11608459
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105046356334?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 68] C04 · APROVADO · 2025 · Lecture Notes in Computer Science
+      LLM-Driven Knowledge Extraction in Temporal and Description Logics
+      autores: Duranti D.; Giorgini P.; Mazzullo A.; Robol M.; Roveri M.
+      DOI  : 10.1007/978-3-031-77792-9_12
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 9
+      URL  : https://www.scopus.com/pages/publications/85210801587?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 69] C04 · INDECISO · 2025 · Lecture Notes in Business Information Processing
+      Leveraging LLMs to Discover Causal Dependencies: A Case Study on a University Program
+      autores: Diamantini C.; Gobbi C.; Mele A.; Potena D.; Rossetti C.
+      DOI  : 10.1007/978-3-031-94931-9_19
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105009241441?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/ec627e2aa527.pdf
+      tentativa 2026-09-07: success via semantic_scholar [arquivo ausente em disco]
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 70] C04 · INDECISO · 2025 · Lecture Notes in Informatics (LNI), Proceedings - Series of the Gesellschaft fur Informatik (GI)
+      Petri Net of Thoughts: A Structure-Enhanced Prompting Approach for Process-Aware Artificial
+      Intelligence
+      autores: Gavric A.; Bork D.; Proper H.
+      DOI  : 10.18420/emisa2025-15
+      fontes: Scopus · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/105045705171?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+
+[ 71] C04 · APROVADO · 2024 · Proceedings of the International Conference on Educational Data Mining
+      Mining Epistemic Actions of Programming Problem Solving with Chat-GPT
+      autores: Majumdar R.; Prasad P.; Sane A.
+      DOI  : 10.5281/zenodo.12729902
+      fontes: Scopus · publisher: Scopus · citacoes: 9
+      URL  : https://www.scopus.com/pages/publications/105023315342?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/3d53044cf06d.pdf
+      tentativa 2026-09-07: success via openalex [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 72] C04 · INDECISO · 2024 · arXiv
+      Re-Thinking Process Mining in the AI-Based Agents Era
+      autores: Alessandro Berti; Mayssa Maatallah; Urszula Jessen; Michal Sroka; Sonia Ayachi Ghannouchi
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2408.07720
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 73] C04 · INDECISO · 2023 · CEUR Workshop Proceedings
+      Towards Large Language Model Architectures for Knowledge Acquisition and Strategy Synthesis
+      autores: Giorgini P.; Mazzullo A.; Robol M.; Roveri M.
+      DOI  : (sem DOI)
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/85184520918?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 74] C04 · APROVADO · 2023 · CEUR Workshop Proceedings
+      Why are my Pizzas late?
+      autores: Fahland D.; Fournier F.; Limonad L.; Skarbovsky I.; Swevels A.J.E.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/85180150865?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+####################################################################################################
+# C05  —  13 sem PDF  |  extracao de event log a partir de texto nao estruturado
+####################################################################################################
+
+[ 75] C05 · APROVADO · 2026 · Lecture Notes in Business Information Processing
+      A Local LLM Based Pipeline for Fusing Textual Error Reports and Event Logs for Process Mining
+      autores: Britton M.; Fonger F.; Koschmider A.
+      DOI  : 10.1007/978-3-032-28274-3_2
+      fontes: Scopus; Springer Nature · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105041801588?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 76] C05 · INDECISO · 2026 · arXiv
+      Automated Event Log Generation from Unstructured Text Using Finetuned LLMs
+      autores: Maximilian Seeth; Gabriel Marques Tavares; Daniel Schuster
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2609.01320
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 77] C05 · APROVADO · 2026 · International Journal of Cooperative Information Systems
+      From Prompt to Process: Event Log Extraction From Relational Databases Using Large Language
+      Models
+      autores: Dani V.S.; Dees M.; Leopold H.; Busch K.; Beerepoot I.; van der Werf J.M.E.M.; Reijers H.A.
+      DOI  : 10.1142/s0218843026500012
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105033916824?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 78] C05 · APROVADO · 2026 · Lecture Notes in Business Information Processing
+      From Text to Process: Leveraging LLMs to Unveil Italian Lawmaking
+      autores: Contestabile M.; Ferrara C.; Giovannetti A.; Parrillo G.; Vandin A.
+      DOI  : 10.1007/978-3-032-13426-4_38
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105038850694?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 79] C05 · APROVADO · 2026 · Computer Law and Security Review
+      Legal process mining for the analysis of public procurement workflows
+      autores: Nai R.; Sulis E.; Audrito D.; Trifiletti V.M.S.; Di Caro L.; Genga L.
+      DOI  : 10.1016/j.clsr.2026.106283
+      fontes: Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105031783812?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 80] C05 · APROVADO · 2026 · Information Systems
+      Process mining between the lines: Extracting object-centric event logs from textual data
+      autores: Buss A.; Kecht C.; Kratsch W.; Röglinger M.; Sadeghianasl S.; Wynn M.T.
+      DOI  : 10.1016/j.is.2026.102713
+      fontes: Scopus · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/105033210732?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/3f05bada1801.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 81] C05 · APROVADO · 2025 · CEUR Workshop Proceedings
+      Augmenting Public Procurement Event Logs with Large Language Models: a Legal Process Mining
+      Approach
+      autores: Spada I.; Sulis E.; Audrito D.; Trifiletti V.M.S.; Nai R.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105039631876?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 82] C05 · APROVADO · 2025 · Lecture Notes in Computer Science
+      Event Log Extraction for Process Mining Using Large Language Models
+      autores: Stein Dani V.; Dees M.; Leopold H.; Busch K.; Beerepoot I.; van der Werf J.M.E.M.; Reijers H.A.
+      DOI  : 10.1007/978-3-031-81375-7_4
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 7
+      URL  : https://www.scopus.com/pages/publications/85218947517?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 83] C05 · INDECISO · 2025 · Lecture Notes in Business Information Processing
+      From Words to Workflows: Extracting Object-Centric Event Logs from Textual Data
+      autores: Buss A.; Kecht C.; Kratsch W.; Röglinger M.; Sadeghianasl S.; Wynn M.T.
+      DOI  : 10.1007/978-3-031-94590-8_5
+      fontes: Scopus · publisher: Scopus · citacoes: 4
+      URL  : https://www.scopus.com/pages/publications/105008664960?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 84] C05 · APROVADO · 2025 · Proceedings - 2025 IEEE International Conference on Collaborative Advances in Software and Computing, CASCON 2025
+      LLM-Driven Event Log Generation from Forensic Cases: A Comparative Study of ChatGPT, Claude, and
+      Gemini
+      autores: Gendi M.; Andritsos P.
+      DOI  : 10.1109/cascon66301.2025.00115
+      fontes: IEEE Xplore; Scopus; Web of Science · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/105033215751?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 85] C05 · APROVADO · 2025 · Computer Law and Security Review
+      Leveraging process mining and event log enrichment in European public procurement analysis: a
+      case study
+      autores: Nai R.; Sulis E.; Audrito D.; Trifiletti V.M.S.; Meo R.; Genga L.
+      DOI  : 10.1016/j.clsr.2025.106144
+      fontes: Scopus · publisher: Scopus · citacoes: 8
+      URL  : https://www.scopus.com/pages/publications/105035008648?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/0acdd5fcc35a.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 86] C05 · APROVADO · 2025 · Journal of Biomedical Informatics
+      Turning Dialogues Into Event Data: Lessons From GPT-Based Recognition of Nursing Actions
+      autores: Beerepoot I.; Brinkkemper S.; Huntink E.; Duman B.; Reijers H.A.; Bleijenberg N.
+      DOI  : 10.1016/j.jbi.2025.104957
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105021866272?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/c0cfc3e3e0d6.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 87] C05 · APROVADO · 2024 · Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)
+      Social Network Mining from Natural Language Text and Event Logs for Compliance Deviation
+      Detection
+      autores: Mustroph H.; Winter K.; Rinderle-Ma S.
+      DOI  : 10.1007/978-3-031-46846-9_19
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 8
+      URL  : https://www.scopus.com/pages/publications/85175960924?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+####################################################################################################
+# C06  —  9 sem PDF  |  deteccao de anomalias e qualidade de log
+####################################################################################################
+
+[ 88] C06 · APROVADO · 2026 · Lecture Notes in Computer Science
+      MALL: A Mamba-Based Autoencoder Enhanced by an LLM for Multi-Perspective Business Process
+      Anomaly Detection
+      autores: Pei Z.; Li G.
+      DOI  : 10.1007/978-981-95-5015-9_25
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105028353936?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 89] C06 · APROVADO · 2026 · Lecture Notes in Business Information Processing
+      PMAx: An Agentic Framework for AI-Driven Process Mining
+      autores: Antonov A.; Kourani H.; Berti A.; Park G.; van der Aalst W.M.P.
+      DOI  : 10.1007/978-3-032-28274-3_26
+      fontes: Scopus; arXiv · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105041908298?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 90] C06 · APROVADO · 2026 · Lecture Notes in Computer Science
+      Towards Agentic AI for Event Log Data Quality Assessment
+      autores: Comuzzi M.; Ra S.; Narmanova D.; Cho S.; Hong Y.; Jung S.
+      DOI  : 10.1007/978-3-032-28117-3_23
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105041779709?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 91] C06 · APROVADO · 2025 · Systems
+      Domain Knowledge-Enhanced Process Mining for Anomaly Detection in Commercial Bank Business
+      Processes
+      autores: Li Y.; Ni Z.; Xiao B.
+      DOI  : 10.3390/systems13070545
+      fontes: Scopus · publisher: Scopus · citacoes: 7
+      URL  : https://www.scopus.com/pages/publications/105011751460?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 92] C06 · APROVADO · 2025 · 2025 3rd International Conference on Foundation and Large Language Models, FLLM 2025
+      Leveraging GPT-4o Efficiency for Detecting Rework Anomaly in Business Processes
+      autores: Derakhshan M.; Mohammadi F.
+      DOI  : 10.1109/fllm67465.2025.11391132
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: 1
+      URL  : https://www.scopus.com/pages/publications/105035895571?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 93] C06 · INDECISO · 2024 · CEUR Workshop Proceedings
+      CSV-PM-LLM-Parsing: Automatic Ingestion of CSV Event Logs for Process Mining using LLMs
+      autores: Berti A.; van der Aalst W.M.P.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/85204983439?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 94] C06 · INDECISO · 2024 · CEUR Workshop Proceedings
+      Explainable Object-Centric Anomaly Detection: the Role of Domain Knowledge
+      autores: Berti A.; Jessen U.; van der Aalst W.M.P.; Fahland D.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/85204991972?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[ 95] C06 · APROVADO · 2024 · 2024 IEEE 8th International Conference on Information and Communication Technology, CICT 2024
+      ProM-Ex: An Explainable Framework for Anomaly Detection in Process Mining Using Large Language
+      Models
+      autores: Tripathi A.; Jadhav S.; Singh S.; Nandan S.K.; Vyas R.; Vyas O.P.
+      DOI  : 10.1109/cict64037.2024.10899435
+      fontes: IEEE Xplore; Scopus · publisher: Scopus · citacoes: 3
+      URL  : https://www.scopus.com/pages/publications/105000620088?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 96] C06 · INDECISO · 2024 · Lecture Notes in Computer Science
+      xSemAD: Explainable Semantic Anomaly Detection in Event Logs Using Sequence-to-Sequence Models
+      autores: Busch K.; Kampik T.; Leopold H.
+      DOI  : 10.1007/978-3-031-70396-6_18
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 7
+      URL  : https://www.scopus.com/pages/publications/85203867646?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+####################################################################################################
+# C07  —  8 sem PDF  |  conformidade assistida por LLM em processos medicos
+####################################################################################################
+
+[ 97] C07 · APROVADO · 2026 · Studies in Health Technology and Informatics
+      From Discharge Letters to Process Traces with LLMs: A Human-in-the-Loop Pipeline
+      autores: Bottrighi A.; Canessa A.; Ferrandi D.; Leonardi G.; Maconi A.; Massarino C.; Montani S.; Roveta A.; Striani M.
+      DOI  : 10.3233/shti260339
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105039958209?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/a4c10afb1d70.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 98] C07 · APROVADO · 2026 · Communications in Computer and Information Science
+      LLM-Assisted Conformance Checking for Medical Processes
+      autores: Leonardi G.; Montani S.; Striani M.
+      DOI  : 10.1007/978-3-032-16708-8_14
+      fontes: Scopus; Springer Nature; Web of Science · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105038415116?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[ 99] C07 · APROVADO · 2026 · arXiv
+      LLM-Orchestrated Conformance Checking in Stroke Care Without Computer-Interpretable Guidelines
+      autores: Giorgio Leonardi; Stefania Montani; Manuel Striani; Alessandro Canessa; Delfina Ferrandi
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2606.09489
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+[100] C07 · APROVADO · 2026 · Lecture Notes in Business Information Processing
+      Multimodal Interpretable Feedback for Phlebotomy Training: A Conformance-Oriented Prototype with
+      Time-Aligned Video and LLM-Based Reports
+      autores: Jiménez-Cruz R.; García-Bañuelos L.; Torres-Huitzil C.
+      DOI  : 10.1007/978-3-032-28274-3_3
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105041871166?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: parcial — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[101] C07 · APROVADO · 2026 · Information Systems
+      Multimodal predictive process monitoring and its application to explainable clinical pathways
+      autores: Pasquadibisceglie V.; Donadello I.; Appice A.; Lanz O.; Maggi F.M.; Fiameni G.; Malerba D.
+      DOI  : 10.1016/j.is.2026.102698
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 5
+      URL  : https://www.scopus.com/pages/publications/105030191983?origin=resultslist
+      >>> CAMINHO GRAVADO (arquivo sumiu): research/articles/baseline/c313e83ee964.pdf
+      tentativa 2026-09-07: skipped_exists via existing [arquivo ausente em disco]
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[102] C07 · APROVADO · 2025 · Applied Sciences (Switzerland)
+      Checking Medical Process Conformance by Exploiting LLMs
+      autores: Leonardi G.; Montani S.; Striani M.
+      DOI  : 10.3390/app151810184
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 2
+      URL  : https://www.scopus.com/pages/publications/105017239500?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[103] C07 · INDECISO · 2025 · Lecture Notes in Computer Science
+      Exploiting LLMs for Supporting Conformance Checking on Medical Processes
+      autores: Leonardi G.; Montani S.; Striani M.
+      DOI  : 10.1007/978-3-031-95841-0_42
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105009768044?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[104] C07 · APROVADO · 2025 · CEUR Workshop Proceedings
+      Surgery AI: Multimodal Process Mining and Mixed Reality for Real-time Surgical Conformance
+      Checking and Guidance
+      autores: Gavric A.; Bork D.; Proper H.A.
+      DOI  : (sem DOI)
+      fontes: Scopus · publisher: Scopus · citacoes: -
+      URL  : https://www.scopus.com/pages/publications/105017540296?origin=resultslist
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+####################################################################################################
+# C08  —  3 sem PDF  |  residual: CPN, automatos, decisao e arquitetura
+####################################################################################################
+
+[105] C08 · INDECISO · 2026 · Journal of Manufacturing Systems
+      MCMAS: Causality-driven collaborative optimization in low-carbon industrial parks with large
+      language models-empowered multi-agent systems
+      autores: Wu T.; Li J.; Liu Q.; Bao J.
+      DOI  : 10.1016/j.jmsy.2025.12.015
+      fontes: Scopus; Web of Science · publisher: Scopus · citacoes: 3
+      URL  : https://www.scopus.com/pages/publications/105025156317?origin=resultslist
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[106] C08 · INDECISO · 2026 · NOMS 2026-2026 IEEE Network Operations and Management Symposium
+      Performance Evaluation of LLMs for Generating and Enriching Application Behavioural Automata
+      autores: Isobe; Katsuki; Urli; Aristide; Schnepf; Nicolas; Badonnel; Rémi
+      DOI  : 10.1109/noms69089.2026.11668368
+      fontes: IEEE Xplore · publisher: IEEE · citacoes: -
+      URL  : https://ieeexplore.ieee.org/document/11668368/
+      tentativa 2026-09-07: FALHOU (All sources exhausted) — tentou unpaywall, semantic_scholar, openalex, scihub
+      metadado de PDF: ok — ficha bibliografica via Crossref/OpenAlex, nao e o arquivo
+
+[107] C08 · INDECISO · 2026 · arXiv
+      Trace2Policy: From Expert Behavior Traces to Self-Evolving Decision Agents
+      autores: Junli Zha; Jinbo Wang; Chao Zhou; Xiang Song
+      DOI  : (sem DOI)
+      fontes: arXiv · publisher: arXiv · citacoes: -
+      URL  : https://arxiv.org/abs/2606.10457
+      tentativa 2026-09-07: sem registro no checkpoint (não tem DOI p/ casar)
+
+====================================================================================================
+FIM — 107 registros sem PDF.
+====================================================================================================

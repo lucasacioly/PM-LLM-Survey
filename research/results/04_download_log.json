@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-09-07T12:20:25.051757",
+  "input_csv": "/home/lucas/research/proc-mine/research/sources/consolidated/web-of-science_with_pdfs.csv",
+  "output_csv": "/home/lucas/research/proc-mine/research/sources/consolidated/web-of-science_with_pdfs.csv",
+  "pdf_dir": "/home/lucas/research/proc-mine/research/articles/baseline",
+  "proxy_used": false,
+  "stats": {
+    "total": 66,
+    "processed": 152,
+    "success": 9,
+    "failed": 90,
+    "skipped_exists": 53,
+    "skipped_no_source": 0,
+    "by_source": {
+      "unpaywall": 2,
+      "proxy": 0,
+      "semantic_scholar": 5,
+      "openalex": 2,
+      "scihub": 0
+    },
+    "abstracts_extracted": 7,
+    "abstracts_improved": 20
+  }
+}

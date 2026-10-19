@@ -1,0 +1,1237 @@
+{
+  "timestamp": "2026-09-07T13:53:28.262666",
+  "total": 204,
+  "coherence": {
+    "ok": 92,
+    "parcial": 57,
+    "sem_pdf": 55
+  },
+  "fields_filled_total": 48,
+  "fields_filled_map": {},
+  "details": [
+    {
+      "title": "Leveraging large language models for agentic process analytics assistants: Assessing accuracy in pro",
+      "doi": "10.1016/j.eswa.2026.133347",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "A conversational tool for AI-driven feedback for UML modeling",
+      "doi": "10.1007/s10270-026-01373-x",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "A Four Layer Cybersecurity Framework for Digital Twin Systems in the Food Industry",
+      "doi": "10.37394/23202.2026.25.12",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(94)"
+    },
+    {
+      "title": "A Local LLM Based Pipeline for Fusing Textual Error Reports and Event Logs for Process Mining",
+      "doi": "10.1007/978-3-032-28274-3_2",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "A Neuro-symbolic Framework for Compliance Management with Declarative Models",
+      "doi": "10.1007/978-3-032-28160-9_25",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "A Systematic Review of Generative AI Applications in Process Mining: Techniques, Challenges, and Fut",
+      "doi": "10.1109/icciaa68481.2026.11543805",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "An AI-enabled framework for reducing administrative bureaucracy in higher education while maintainin",
+      "doi": "10.1007/s44163-026-01565-w",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "An Automating Tendering Performance Interpretation via Process Mining and an LLM-Based Agent",
+      "doi": "10.48084/etasr.16343",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "An In-Context Foundation Model for Predictive Process Monitoring on Event Logs",
+      "doi": "10.1109/access.2026.3658877",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "An LLM-Based Generation and Visualization Method for Cross-Organizational Emergency Response Process",
+      "doi": "10.1109/iceaai68945.2026.11442400",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Applying Text-to-SQL in Process Mining: Leveraging Natural Language for Data Insights",
+      "doi": "10.1007/978-3-032-01130-5_16",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Architecting software monitors for control-flow anomaly detection through large language models and ",
+      "doi": "10.1016/j.infsof.2026.108133",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Automated BPMN Model Generation from Textual Process Descriptions: A Multi-Stage LLM-Driven Approach",
+      "doi": "10.1109/syscon66367.2026.11503535",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Automated Event Log Generation from Unstructured Text Using Finetuned LLMs",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Automatic Generation of ABM Narratives Using Simulation Traces and LLM",
+      "doi": "10.1007/978-3-032-16328-8_3",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "AutoScale-AI: Leveraging Intelligent Automation through RPA-AI Synergy for Operational Agility and S",
+      "doi": "10.1109/aimla67915.2026.11522298",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Beyond Pass/Fail: Using Process Mining to Understand How LLMs Resist (and Fail) Red Team Attacks",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "BPMN Assistant: An LLM-Based Approach to Business Process Modeling",
+      "doi": "10.3390/app16052213",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(95)"
+    },
+    {
+      "title": "Breaking the “80-point ceiling”: librarians as facilitators of LLM clean-up engineering",
+      "doi": "10.1016/j.acalib.2026.103273",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Bridging Object-Centric Process Mining and LLM-Based Multi-Agent Systems: A Systematic Literature Re",
+      "doi": "10.1109/aeect69724.2026.11657849",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Bridging the Interpretability Gap in Process Mining: A Comprehensive Approach Combining Explainable ",
+      "doi": "10.1007/978-3-032-08324-1_4",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Building a Process-Modeling Tool using Agentic AI: An Experience Report on PM4Py-UCM",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Business Process Discovery Through Agentic Generative AI",
+      "doi": "10.1007/978-981-95-5015-9_19",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Configuring Large Reasoning Models Using Process Mining: A Benchmark and a Case Study",
+      "doi": "10.1007/978-3-032-13426-4_30",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Convergence of Large Language Models, Internet of Things, and Process Mining: A Systematic Literatur",
+      "doi": "10.1109/access.2026.3696767",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Conversational Process Model Redesign",
+      "doi": "10.1142/s0218843026500048",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Conversations about conversational code: on the collaborative critical code studies reading of ELIZA",
+      "doi": "10.1007/s00146-026-03086-7",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(100)"
+    },
+    {
+      "title": "De-Linearizing Agent Traces: Bayesian Inference of Latent Partial Orders for Efficient Execution",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Design and performance of AI agents interfacing with an atomic layer deposition tool",
+      "doi": "10.1063/5.0318770",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Detecting Undesired Process Behavior by Means of Retrieval Augmented Generation",
+      "doi": "10.1007/978-3-032-02929-4_11",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Diagnosing LLM Hallucinations in Process Mining Tasks: a Taxonomy and a Benchmark",
+      "doi": "10.1007/978-3-032-17618-9_41",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial"
+    },
+    {
+      "title": "Discovering Coordinated Processes from Social Online Networks",
+      "doi": "10.1007/978-3-032-13426-4_6",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Do Recipes Have Personas? Characterizing and Generating Creator Style in Attributed Procedural Graph",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Efficient Online Continual Foundation Model Fine-Tuning for Predictive Process Monitoring",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Enabling Non-Simulation Experts to Adapt Digital Twins during Production System Redesign using Agent",
+      "doi": "10.1145/3802463.3802479",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(91)"
+    },
+    {
+      "title": "Enhancing next activity prediction in process mining with Retrieval-Augmented Generation",
+      "doi": "10.1016/j.is.2025.102642",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Enhancing Predictive Process Monitoring on Small-Scale Event Logs Using LLMs",
+      "doi": "10.1007/978-3-032-02929-4_16",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Evaluating large language models on business process modeling: framework, benchmark, and self-improv",
+      "doi": "10.1007/s10270-025-01318-w",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Evaluating LLM-Based Process Explanations Under Progressive Behavioral-Input Reduction",
+      "doi": "10.1007/978-3-032-16234-2_10",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Evaluation of an Architecture for an LLM-Based Analytics System for Exploratory Process Mining",
+      "doi": "10.1007/978-3-032-28117-3_8",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Exploring LLM Features in Predictive Process Monitoring for Small-Scale Event-Logs",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Extracting declarative constraints for process modeling from natural language descriptions with larg",
+      "doi": "10.1016/j.dss.2026.114627",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Extracting Multi-Destination Tourism Flows Using LLM-Driven Process Mining: A Case Study of Structur",
+      "doi": "10.1109/kst67832.2026.11432037",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "FIDES: A Neuro-Symbolic Conversational Tool for Faithful Production Process Intelligence",
+      "doi": "10.1007/978-3-032-27997-2_22",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "From Discharge Letters to Process Traces with LLMs: A Human-in-the-Loop Pipeline",
+      "doi": "10.3233/shti260339",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(98)"
+    },
+    {
+      "title": "From Prompt to Process: Event Log Extraction From Relational Databases Using Large Language Models",
+      "doi": "10.1142/s0218843026500012",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(98)"
+    },
+    {
+      "title": "From Text to Process: Leveraging LLMs to Unveil Italian Lawmaking",
+      "doi": "10.1007/978-3-032-13426-4_38",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "GenAI in Call Centers: Suitability of LLMs",
+      "doi": "10.1007/978-3-032-00549-6_9",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Generative AI for Collaborative Learning: Fostering Critical Thinking in Teacher Education",
+      "doi": "10.1002/jcal.70256",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_ok(99)"
+    },
+    {
+      "title": "Generative AI-Enhanced Business Process Modeling in Governmental Organizations: Opportunities and Ch",
+      "doi": "10.1109/src70627.2026.11550709",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "GRAG4PM: Graph Retrieval Augmented Generation Framework Adapted for Process Mining",
+      "doi": "10.3390/app16105152",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "HealthProcessAI: a technical framework and proof-of-concept for LLM-enhanced healthcare process mini",
+      "doi": "10.3389/frai.2026.1716819",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(100)"
+    },
+    {
+      "title": "Improving Course Design Through LLM-Assisted Educational Process Mining",
+      "doi": "10.1007/978-981-92-1792-2_4",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok"
+    },
+    {
+      "title": "Intelligent Conformance Checking Approach for Emergency Process in Coal-Power Integrated Enterprises",
+      "doi": "10.1145/3807246.3807321",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_ok(96)"
+    },
+    {
+      "title": "IoT Miner – Intelligent Extraction of Event Logs from Sensor Data for Process Mining",
+      "doi": "10.1007/978-3-032-13426-4_17",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Knowledge Graphs as a Semantic Layer for Understanding Robotic Video",
+      "doi": "10.1007/978-3-032-28160-9_22",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "LAMAS: An Organisation-centred Architecture for Agentic AI",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Large Language Models for Process Knowledge Acquisition: Designing and Evaluating a Multi-agent Syst",
+      "doi": "10.1007/s12599-025-00976-w",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_ok(99)"
+    },
+    {
+      "title": "Legal process mining for the analysis of public procurement workflows",
+      "doi": "10.1016/j.clsr.2026.106283",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Leveraging Extensive Linguistic Models for Enhanced Business Process Management: An Exploratory Rese",
+      "doi": "10.1109/ccic68129.2026.11485970",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Assisted Conformance Checking for Medical Processes",
+      "doi": "10.1007/978-3-032-16708-8_14",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Driven Multimodal Knowledge Graph Construction for Industrial Process With Prompt Optimization a",
+      "doi": "10.1109/tfuzz.2026.3665172",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Orchestrated Conformance Checking in Stroke Care Without Computer-Interpretable Guidelines",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "M2-PALE: A Framework for Explaining Multi-Agent MCTS--Minimax Hybrids via Process Mining and LLMs",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "MALL: A Mamba-Based Autoencoder Enhanced by an LLM for Multi-Perspective Business Process Anomaly De",
+      "doi": "10.1007/978-981-95-5015-9_25",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "MCMAS: Causality-driven collaborative optimization in low-carbon industrial parks with large languag",
+      "doi": "10.1016/j.jmsy.2025.12.015",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "MEGAEL: automated multimodal event generation for IoT-driven process mining using generative AI",
+      "doi": "10.1007/s44443-026-00700-y",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Multi-Agent LLM Framework for PRECEDE-PROCEED Aligned Behavior Change Intervention Design",
+      "doi": "10.1145/3748522.3779982",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(93)"
+    },
+    {
+      "title": "Multimodal Interpretable Feedback for Phlebotomy Training: A Conformance-Oriented Prototype with Tim",
+      "doi": "10.1007/978-3-032-28274-3_3",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Multimodal predictive process monitoring and its application to explainable clinical pathways",
+      "doi": "10.1016/j.is.2026.102698",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Multimodal Zero-Shot Activity Recognition for Process Mining of Robotic Systems",
+      "doi": "10.1007/978-3-032-02936-2_19",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Performance Evaluation of LLMs for Generating and Enriching Application Behavioural Automata",
+      "doi": "10.1109/noms69089.2026.11668368",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "PMAx: An Agentic Framework for AI-Driven Process Mining",
+      "doi": "10.1007/978-3-032-28274-3_26",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Predicting Benefits from Event Logs using Generative AI",
+      "doi": "10.1145/3796130.3796152",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "PRISMA: Physically-Aware Reasoning and Intelligent Semantic Mining Architecture for IoT Process Disc",
+      "doi": "10.1109/access.2026.3664833",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Process mining between the lines: Extracting object-centric event logs from textual data",
+      "doi": "10.1016/j.is.2026.102713",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Process-aware programming assessment through temporal knowledge graph reasoning and LLM verification",
+      "doi": "10.1007/s44163-026-01423-9",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Special issue on intelligent systems, ISMIS’24 selected papers",
+      "doi": "10.1007/s10844-026-01030-1",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Text to Massing: A human-AI workflow for 3D massing design Architectural design: brief into reproduc",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "The Capabilities and Limitations of Applying Large Language Models in Process Mining: A Systematic L",
+      "doi": "10.1109/infoteh68759.2026.11477752",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Time Series Foundation Models for Process Model Forecasting",
+      "doi": "10.1007/978-3-032-28110-4_5",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Towards Agentic AI for Event Log Data Quality Assessment",
+      "doi": "10.1007/978-3-032-28117-3_23",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Towards Automated Compliance Checking for Care Trajectories: Process Extraction Using Large Language",
+      "doi": "10.1007/978-3-032-21514-7_9",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Trace2Policy: From Expert Behavior Traces to Self-Evolving Decision Agents",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Transparent AI Feedback via Process-Aware Modeling: An Educational Middleware Approach",
+      "doi": "10.1109/eits70066.2026.11609624",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Understanding Student Interaction with AI-Powered Next-Step Hints: Strategies and Challenges",
+      "doi": "10.1145/3770762.3772544",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(94)"
+    },
+    {
+      "title": "A chit-chat between Llama 2 and ChatGPT for the automated creation of exploits",
+      "doi": "10.1016/j.comnet.2025.111501",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "A Proposal For Handling Query Ambiguity For Process Mining Tasks",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "AI- Powered Workflow Visualization from PDF Documents through LLM- Driven Automation",
+      "doi": "10.1109/icih67754.2025.11608459",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "AI-Enhanced Business Process Automation: A Case Study in the Insurance Domain Using Object-Centric P",
+      "doi": "10.1007/978-3-031-95397-2_1",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Amalgamation of Classical and Large Language Models for Duplicate Bug Detection: A Comparative Study",
+      "doi": "10.32604/cmc.2025.057792",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(95)"
+    },
+    {
+      "title": "An Adaptive Multi-Agent Framework for Semantic-Aware Process Mining",
+      "doi": "10.3390/computers14110481",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "An LLM-Based Q&A Natural Language Interface to Process Mining",
+      "doi": "10.1007/978-3-031-82225-4_1",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Are Large Language Models Fluent in Declarative Process Mining?",
+      "doi": "10.24963/ijcai.2025/501",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(95)"
+    },
+    {
+      "title": "Augmenting Public Procurement Event Logs with Large Language Models: a Legal Process Mining Approach",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "BrickSmart: Leveraging Generative AI to Support Children's Spatial Language Learning in Family Block",
+      "doi": "10.1145/3706598.3714212",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(93)"
+    },
+    {
+      "title": "Bridging Domain Knowledge and Process Discovery Using Large Language Models",
+      "doi": "10.1007/978-3-031-78666-2_4",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Bridging the Gap Between Traditional Process Mining and Object-Centric Process Mining †",
+      "doi": "10.3390/engproc2025112054",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Checking Medical Process Conformance by Exploiting LLMs",
+      "doi": "10.3390/app151810184",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "ClustXRAI: Interactive Cluster Exploration and Explanation for Process Mining with Generative AI",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "COMPASS: A Process Mining-based Methodology for Prompt Optimization of Large Language Model Agents",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Conversationally Actionable Process Model Creation",
+      "doi": "10.1007/978-3-031-81375-7_3",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "CPN-Py: A Python-Based Tool for Modeling and Analyzing Colored Petri Nets",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Development and Evaluation of an Interactive Web Interface for BPMN Elements Identification from Nat",
+      "doi": "10.1016/j.procs.2025.02.139",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Domain Adaptation of LLMs for Process Data",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Domain Knowledge-Enhanced Process Mining for Anomaly Detection in Commercial Bank Business Processes",
+      "doi": "10.3390/systems13070545",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Effect of Large Language Model Use on Programming Project Groups",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Enhancement of Low-Level Event Abstraction with Large Language Models (LLMs)",
+      "doi": "10.1007/978-3-031-78666-2_16",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Enhancing Predictive Process Monitoring Using Semantic Information",
+      "doi": "10.1007/978-3-031-82225-4_22",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Evaluation of Integrating LLMs with Telemetry Data from Optical Networks",
+      "doi": "10.1109/icmlcn64995.2025.11140531",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Event Log Extraction for Process Mining Using Large Language Models",
+      "doi": "10.1007/978-3-031-81375-7_4",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "ExOAR: Expert-Guided Object and Activity Recognition from Textual Data",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Exploiting LLMs for Supporting Conformance Checking on Medical Processes",
+      "doi": "10.1007/978-3-031-95841-0_42",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "From Words to Workflows: Extracting Object-Centric Event Logs from Textual Data",
+      "doi": "10.1007/978-3-031-94590-8_5",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "GenAI in Business Process Management: A Systematic Review of the Current State",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Generative artificial intelligence-supported programming education: Effects on learning performance,",
+      "doi": "10.14742/ajet.9932",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(98)"
+    },
+    {
+      "title": "How are LLMs Used for Conceptual Modeling? An Exploratory Study on Interaction Behavior and User Per",
+      "doi": "10.1007/978-3-031-75872-0_14",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Integrating Domain Knowledge into Process Discovery Using Large Language Models",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Integration of LLM and RAG to Enhance Process Mining for Open Library Book Loans",
+      "doi": "10.1109/icca66035.2025.11430774",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Knowledge-Driven Hallucination in Large Language Models: An Empirical Study on Process Modeling",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Large Language Models in a Local Environment for Generative AI-Based Automated Event Log Processing ",
+      "doi": "10.12720/jait.16.12.1734-1745",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Leveraging GPT-4o Efficiency for Detecting Rework Anomaly in Business Processes",
+      "doi": "10.1109/fllm67465.2025.11391132",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Leveraging LLMs to Discover Causal Dependencies: A Case Study on a University Program",
+      "doi": "10.1007/978-3-031-94931-9_19",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Leveraging process mining and event log enrichment in European public procurement analysis: a case s",
+      "doi": "10.1016/j.clsr.2025.106144",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Based Event Abstraction and Integration for IoT-Sourced Logs",
+      "doi": "10.1007/978-3-031-78666-2_11",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "LLM-DPM - Workshop on Large Language Models for Data Process Management",
+      "doi": "10.1145/3722212.3724492",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Driven Event Log Generation from Forensic Cases: A Comparative Study of ChatGPT, Claude, and Gem",
+      "doi": "10.1109/cascon66301.2025.00115",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Driven Knowledge Extraction in Temporal and Description Logics",
+      "doi": "10.1007/978-3-031-77792-9_12",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Enhanced Human-Machine Interaction for Adaptive Decision-Making in Dynamic Manufacturing Process",
+      "doi": "10.1109/access.2025.3549529",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "LLMs that Understand Processes: Instruction-tuning for Semantics-Aware Process Mining",
+      "doi": "10.1109/icpm66919.2025.11220725",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Locally Hosted Conversational Process Mining for Production Data via Graph-based Retrieval-Augmented",
+      "doi": "10.24191/jmeche.v14i1.5757",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Next timestamp prediction in business process monitoring using large language models",
+      "doi": "10.1117/12.3059952",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "On the Potential of Large Language Models to Solve Semantics-Aware Process Mining Tasks",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Petri Net of Thoughts: A Structure-Enhanced Prompting Approach for Process-Aware Artificial Intellig",
+      "doi": "10.18420/emisa2025-15",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "PM-LLM-Benchmark: Evaluating Large Language Models on Process Mining Tasks",
+      "doi": "10.1007/978-3-031-82225-4_45",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Process Copilots: Scaling Process Mining Through Conversational Interfaces",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Prompting for creative problem-solving: A process-mining study",
+      "doi": "10.1016/j.learninstruc.2025.102156",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Providing Domain Knowledge for Process Mining with ReWOO-Based Agents",
+      "doi": "10.1007/978-3-031-82225-4_49",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_ok(98)"
+    },
+    {
+      "title": "Reimagining Business Processes with Large Language Models",
+      "doi": "10.1109/compsac65507.2025.00162",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Revealing the Unspoken: Using LLMs to Mobilize and Enrich Tacit Knowledge in Event Logs of Knowledge",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "ShareFlows: Seamless Knowledge Capture and Proactive Push for Efficient Teacher Workflows in Higher ",
+      "doi": "10.1145/3708359.3712138",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(89)"
+    },
+    {
+      "title": "Skill Learning Using Process Mining for Large Language Model Plan Generation",
+      "doi": "10.1007/978-3-031-82225-4_48",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(98)"
+    },
+    {
+      "title": "Straight Outta Logs: Can Large Language Models Overcome Preprocessing in Next Event Prediction?",
+      "doi": "10.1007/978-3-031-78666-2_15",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Surgery AI: Multimodal Process Mining and Mixed Reality for Real-time Surgical Conformance Checking ",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Syntactic comparison of human and AI-written scientific texts",
+      "doi": "10.33039/ami.2025.10.013",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Tell Me What to Do: Automatically Generating Process Improvement Suggestions",
+      "doi": "10.24251/hicss.2025.676",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Text-to-SQL Oriented to the Process Mining Domain: A PT-EN Dataset for Query Translation",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "The Human-Centered AI-DATA Model for Onsite Customer Journeys in E-Commerce",
+      "doi": "10.1007/978-3-031-82957-4_26",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "The ProLiFIC dataset: Leveraging LLMs to Unveil the Italian Lawmaking Process",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Toward Reusable Engineering Knowledge: Generalizing Processes in Digital Triplet Environments with L",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Towards an AI Framework for Scalable Compliance Monitoring in Regulated Sectors",
+      "doi": "10.1109/icccnp63914.2025.11233371",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Turning Dialogues Into Event Data: Lessons From GPT-Based Recognition of Nursing Actions",
+      "doi": "10.1016/j.jbi.2025.104957",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Unlocking Sustainability Compliance: Characterizing the EU Taxonomy for Business Process Management",
+      "doi": "10.1007/978-3-031-78338-8_18",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Unpacking help-seeking process through multimodal learning analytics: A comparative study of ChatGPT",
+      "doi": "10.1016/j.compedu.2024.105198",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Utilization of LLM for Process Mining Analysis of Event Log of Travel Expenses at the Operational Le",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Utilizing Large Language Models in Business ProcessManagement: Applications and Challenges",
+      "doi": "10.3844/jcssp.2025.1921.1932",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Zero-Shot Approaches for the Extraction of Event Logs from Medical Notes",
+      "doi": "10.1007/978-3-031-92474-3_26",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "A RAG-based Feedback Tool to Augment UML Class Diagram Learning",
+      "doi": "10.1145/3652620.3687784",
+      "category": "parcial",
+      "reason": "doi_match; titulo_ok; abstract_parcial(90)"
+    },
+    {
+      "title": "Abstractions, Scenarios, and Prompt Definitions for Process Mining with LLMs: A Case Study",
+      "doi": "10.1007/978-3-031-50974-2_32",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Adapting Self-Regulated Learning in an Age of Generative Artificial Intelligence Chatbots",
+      "doi": "10.3390/fi16060218",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "Automating the Enterprise with Foundation Models",
+      "doi": "10.14778/3681954.3681964",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(98)"
+    },
+    {
+      "title": "Building Process Mining Dashboards Manually or AI-assisted with Celonis Views",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Challenges of Anomaly Detection in the Object-Centric Setting: Dimensions and the Role of Domain Kno",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Conversational Systems for AI-Augmented Business Process Management",
+      "doi": "10.1007/978-3-031-59465-6_12",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "CSV-PM-LLM-Parsing: Automatic Ingestion of CSV Event Logs for Process Mining using LLMs",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Enhancing Process Mining through LLMs: A User-Centric Approach",
+      "doi": "10.1109/cict64037.2024.10899656",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Evaluating Large Language Models in Process Mining: Capabilities, Benchmarks, and Evaluation Strateg",
+      "doi": "10.1007/978-3-031-61007-3_2",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Evaluating the Ability of LLMs to Solve Semantics-Aware Process Mining Tasks",
+      "doi": "10.1109/icpm63005.2024.10680677",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Explainable Object-Centric Anomaly Detection: the Role of Domain Knowledge",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Federated Recommendation via Hybrid Retrieval Augmented Generation",
+      "doi": "10.1109/bigdata62323.2024.10825302",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "From Data to Actionable Insights: Utilizing AI and Process Mining in Manufacturing Processes",
+      "doi": "10.1007/978-3-031-70445-1_34",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "IPMD: Intentional Process Model Discovery from Event Logs",
+      "doi": "10.1007/978-3-031-59468-7_5",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Journey-to-Process Analytics: Fusing Experience with Operations Data",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Leveraging LLMs for Context-Aware Process Mining and Analysis on Multi-Source Data",
+      "doi": "10.1109/cict64037.2024.10899487",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "LLM-Assisted Optimization of Waiting Time in Business Processes: A Prompting Method",
+      "doi": "10.1007/978-3-031-70396-6_27",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "LLMs and Process Mining: Challenges in RPA",
+      "doi": "10.1007/978-3-031-56107-8_29",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "LUPIN: A LLM Approach for Activity Suffix Prediction in Business Process Event Logs",
+      "doi": "10.1109/icpm63005.2024.10680620",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Measuring, Analyzing and Managing Process Complexity (Extended Abstract)",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Mining Epistemic Actions of Programming Problem Solving with Chat-GPT",
+      "doi": "10.5281/zenodo.12729902",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(98)"
+    },
+    {
+      "title": "PM4Py.LLM: a Comprehensive Module for Implementing PM on LLMs",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Process Mining Techniques Utilizing ChatGPT: A Comparative Analysis with Disco Software on Call Cent",
+      "doi": "10.1109/ictke62841.2024.10787195",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Process Mining-Driven Optimization of Digital Customer Journeys Based on Audience Intervention Using",
+      "doi": "10.1109/iceccme62383.2024.10796188",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "ProcessTBench: An LLM Plan Generation Dataset for Process Mining",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "ProM-Ex: An Explainable Framework for Anomaly Detection in Process Mining Using Large Language Model",
+      "doi": "10.1109/cict64037.2024.10899435",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "Re-Thinking Process Mining in the AI-Based Agents Era",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Redesigning Business Processes to Reduce Waiting Times Using Large Language Models",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Revolutionizing Process Mining: A Novel Architecture for ChatGPT Integration and Enhanced User Exper",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Social Network Mining from Natural Language Text and Event Logs for Compliance Deviation Detection",
+      "doi": "10.1007/978-3-031-46846-9_19",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Stakeholder-specific Jargon-based Representation of Multimodal Data within Business Process",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "SWDG: Service Workflow Deep Generation Using Large Language Model and Graph Neural Network",
+      "doi": "10.1109/sse62657.2024.00032",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "The Role of ChatGPT in Elevating Customer Experience and Efficiency in Automotive After-Sales Busine",
+      "doi": "10.3390/asi7020029",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_ok(99)"
+    },
+    {
+      "title": "The Solution for Language-Enhanced Image New Category Discovery",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "The Technology Stack: Applying AI Systems for Decision‐Making",
+      "doi": "ieeexplore.ieee.org/document/10950694",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Think-on-Process: Dynamic Process Generation for Collaborative Development of Multi-Agent System",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Uncovering Students’ Processing Tactics Towards ChatGPT’s Feedback in EFL Education Using Learning A",
+      "doi": "10.1007/978-981-97-4442-8_18",
+      "category": "ok",
+      "reason": "doi_match; titulo_ok; abstract_so_registro"
+    },
+    {
+      "title": "WISE: Unraveling Business Process Metrics with Domain Knowledge",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Work Tagger: A Labelling Companion",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "xSemAD: Explainable Semantic Anomaly Detection in Event Logs Using Sequence-to-Sequence Models",
+      "doi": "10.1007/978-3-031-70396-6_18",
+      "category": "parcial",
+      "reason": "doi_match; titulo_parcial; abstract_so_registro"
+    },
+    {
+      "title": "Chit-Chat or Deep Talk: Prompt Engineering for Process Mining",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Conversational Process Modeling: Can Generative AI Empower Domain Experts in Creating and Redesignin",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Leveraging Large Language Models (LLMs) for Process Mining (Technical Report)",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Towards Large Language Model Architectures for Knowledge Acquisition and Strategy Synthesis",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "Why are my Pizzas late?",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    },
+    {
+      "title": "A Case for Business Process-Specific Foundation Models",
+      "doi": "",
+      "category": "sem_pdf",
+      "reason": "sem PDF e sem metadados PDF"
+    }
+  ]
+}

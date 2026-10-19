@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-09-28T18:48:24.392267",
+  "input_csv": "research/results/12_unified_categories.csv",
+  "out_dir": "research/results/13_screening",
+  "total": 200,
+  "note": "Nenhum documento foi excluído. 'annotated_master.csv' contém todos os registros com todas as análises automáticas; os arquivos numerados são recortes por categoria para revisão humana, que decide a inclusão/exclusão final.",
+  "categories": {
+    "Ambos não relevantes": {
+      "n": 11,
+      "pct": 5.5,
+      "file": "04_neither.csv"
+    },
+    "Ambos relevantes": {
+      "n": 138,
+      "pct": 69.0,
+      "file": "01_both_relevant.csv"
+    },
+    "Termos não / Semântica sim": {
+      "n": 1,
+      "pct": 0.5,
+      "file": "03_review_sem_only.csv"
+    },
+    "Termos sim / Semântica não": {
+      "n": 50,
+      "pct": 25.0,
+      "file": "02_review_term_only.csv"
+    }
+  },
+  "master_csv": "annotated_master.csv"
+}
