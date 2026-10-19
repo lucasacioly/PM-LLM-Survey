@@ -225,6 +225,7 @@ research/docs/
 *.pdf
 *.spl
 *.zip
+*.7z
 
 # latex
 ## Archivos auxiliares principales de latex/pdflatex
