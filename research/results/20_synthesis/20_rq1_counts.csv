@@ -1,0 +1,197 @@
+﻿Group,Value,n_papers,Paper_IDs
+Year,2025,37,C01_02; C01_03; C01_04; C01_05; C01_06; C01_07; C01_08; C01_09; C01_10; C01_11; C01_12; C02_11; C02_12; C02_13; C02_14; C02_15; C02_17; C02_18; C03_04; C03_05; C03_06; C03_07; C03_08; C04_08; C04_09; C05_12; C05_15; C05_16; C05_17; C05_18; C06_04; C06_05; C06_06; C07_04; C07_05; C07_06; C08_04
+Year,2026,33,C02_02; C02_03; C02_05; C02_06; C02_07; C02_08; C02_09; C02_10; C02_16; C03_01; C03_02; C03_03; C04_01; C04_02; C04_03; C04_04; C04_05; C04_06; C04_07; C05_10; C05_11; C05_13; C05_14; C05_19; C06_01; C06_02; C06_03; C07_01; C07_02; C07_03; C08_01; C08_02; C08_03
+Year,2024,22,C01_13; C01_14; C01_16; C01_17; C01_18; C01_19; C01_20; C01_21; C02_19; C02_20; C02_21; C03_09; C03_10; C03_11; C03_12; C03_13; C03_14; C04_10; C04_11; C06_07; C06_08; C06_09
+Year,2023,3,C01_22; C04_12; C04_13
+Year,2022,1,C01_23
+Year,2027,1,C01_01
+Cluster,C01,22,C01_01; C01_02; C01_03; C01_04; C01_05; C01_06; C01_07; C01_08; C01_09; C01_10; C01_11; C01_12; C01_13; C01_14; C01_16; C01_17; C01_18; C01_19; C01_20; C01_21; C01_22; C01_23
+Cluster,C02,19,C02_02; C02_03; C02_05; C02_06; C02_07; C02_08; C02_09; C02_10; C02_11; C02_12; C02_13; C02_14; C02_15; C02_16; C02_17; C02_18; C02_19; C02_20; C02_21
+Cluster,C03,14,C03_01; C03_02; C03_03; C03_04; C03_05; C03_06; C03_07; C03_08; C03_09; C03_10; C03_11; C03_12; C03_13; C03_14
+Cluster,C04,13,C04_01; C04_02; C04_03; C04_04; C04_05; C04_06; C04_07; C04_08; C04_09; C04_10; C04_11; C04_12; C04_13
+Cluster,C05,10,C05_10; C05_11; C05_12; C05_13; C05_14; C05_15; C05_16; C05_17; C05_18; C05_19
+Cluster,C06,9,C06_01; C06_02; C06_03; C06_04; C06_05; C06_06; C06_07; C06_08; C06_09
+Cluster,C07,6,C07_01; C07_02; C07_03; C07_04; C07_05; C07_06
+Cluster,C08,4,C08_01; C08_02; C08_03; C08_04
+PM_Task,Discovery,17,C01_02; C01_05; C01_08; C01_14; C01_17; C01_23; C04_01; C04_02; C04_03; C04_05; C04_06; C04_07; C04_08; C04_09; C04_10; C04_12; C04_13
+PM_Task,Reporting,10,C01_11; C01_14; C01_20; C04_01; C04_02; C04_03; C04_04; C04_07; C04_11; C04_13
+PM_Task,Conformance,8,C01_02; C01_14; C01_17; C01_23; C04_01; C04_05; C04_06; C04_07
+PM_Task,Querying,7,C01_02; C01_11; C01_14; C03_13; C04_06; C04_11; C04_13
+PM_Task,process discovery,6,C03_02; C05_10; C05_14; C05_15; C05_16; C05_17
+PM_Task,Performance,5,C01_14; C01_23; C04_04; C04_06; C04_10
+PM_Task,Recommendation,4,C01_11; C01_14; C01_23; C04_04
+PM_Task,Prediction,3,C01_14; C01_23; C04_07
+PM_Task,anomaly detection,3,C03_02; C03_10; C03_13
+PM_Task,improvement recommendations,3,C03_04; C03_06; C03_14
+PM_Task,Log Extraction/Enrichment,2,C02_07; C02_10
+PM_Task,OCEL extraction from unstructured text,2,C05_11; C05_18
+PM_Task,automated report generation,2,C03_06; C03_14
+PM_Task,conformance checking,2,C03_02; C03_13
+PM_Task,semantic next activity prediction (S-NAP),2,C02_16; C02_19
+PM_Task,Anomaly Detection,1,C04_11
+PM_Task,Anomaly detection (E-Heuristic Miner with SOP-based deviations),1,C06_04
+PM_Task,Anomaly detection (rework anomalies in event-log variants),1,C06_06
+PM_Task,Anomaly/outlier detection (contextual and collective),1,C03_14
+PM_Task,Bidirectional translation between natural-language process descriptions and formal Declare specifications,1,C01_04
+PM_Task,Characterization of EU Taxonomy constraints for conformance checking,1,C03_07
+PM_Task,"Comprehensive benchmark of PM tasks including process-mining-specific and process-specific domain knowledge, querying, discovery, conformance, anomaly/root-cause analysis, prediction, fairness assessment, and reporting.",1,C01_10
+PM_Task,Conceptual comparison of case-centric and object-centric PM,1,C03_05
+PM_Task,Conformance checking (cross-organizational deviation diagnosis),1,C06_02
+PM_Task,Conformance checking of patient traces against guideline-derived rules via the Trace Conformance Indicator (TCI),1,C07_04
+PM_Task,"Conformance checking of patient traces against normative rules extracted from a textual stroke guideline using an LLM, quantified by the Trace Conformance Indicator.",1,C07_05
+PM_Task,Conversational process model creation and iterative redesign using change patterns,1,C01_07
+PM_Task,Conversational querying of event logs,1,C01_22
+PM_Task,Conversational querying of production event logs,1,C01_09
+PM_Task,Conversational querying of waiting-time causes and performance problems,1,C01_18
+PM_Task,"Converts unstructured clinical discharge letters into temporally ordered, SNOMED-CT-aligned XES process traces for PM",1,C07_01
+PM_Task,Descriptive tender performance interpretation,1,C03_01
+PM_Task,"Deteccao de comportamento indesejado de controle de fluxo em logs de eventos (padroes inserted, skipped, repeated, replaced, swapped) sem modelo de processo dedicado",1,C06_01
+PM_Task,"Deteccao semantica de anomalias em logs de eventos nos niveis de traco, evento e restricao",1,C06_09
+PM_Task,Discovery of interpretable decision rules ('why') from expert behavior traces,1,C08_03
+PM_Task,Event abstraction and event-log generation from raw industrial sensor data for downstream process mining,1,C02_06
+PM_Task,Event abstraction from raw IoT sensor readings and integration of multiple IoT sources into a PM-friendly event log,1,C02_15
+PM_Task,Event abstraction support through manual and GPT-assisted labelling of fine-grained Active Window Tracking data for process mining,1,C02_21
+PM_Task,Event log enrichment,1,C05_16
+PM_Task,Event log enrichment from tender notices,1,C05_15
+PM_Task,Event log extraction from legal texts,1,C05_14
+PM_Task,Event log extraction from relational databases via LLM-generated SQL,1,C05_12
+PM_Task,Event log generation from nursing conversations,1,C05_17
+PM_Task,Event log generation from unstructured text via fine-tuned LLMs,1,C05_19
+PM_Task,Event log understanding,1,C03_02
+PM_Task,Event-log preparation (task grouping and activity labeling) and RPA connector recommendation,1,C02_20
+PM_Task,Experience/journey-data sentiment analysis,1,C03_11
+PM_Task,Explainable object-centric anomaly detection (OCEL feature/object-level anomalies),1,C06_08
+PM_Task,Extended event log extraction from relational DBs via NL→SQL,1,C05_13
+PM_Task,"Extended process-analytics question taxonomy covering case, activity, resource, temporal, discovery/variant, and what-if/predictive questions",1,C01_01
+PM_Task,"Extracao/enriquecimento de logs de eventos - ingestao automatica de CSV: identificacao de separador e caractere de aspas, selecao das colunas case ID/atividade/timestamp e deteccao do formato de timestamp.",1,C06_07
+PM_Task,"Extracao/enriquecimento de logs de eventos - pre-processamento automatico: deteccao de formato, mapeamento semantico de colunas, padronizacao de timestamps, transformacao case-centric em event-centric e exportacao XES.",1,C06_05
+PM_Task,GUI proof of concept,1,C05_13
+PM_Task,Healthcare/epidemiology process-map interpretation,1,C03_03
+PM_Task,"Integration of ChatGPT with process mining tools for conversational analytics, interpretation, and improvement recommendations across dashboard, discovery, performance, conformance, and organizational mining modules.",1,C01_19
+PM_Task,"Interactive exploration, interpretation and comparison of process-discovery clusters and subprocesses",1,C01_06
+PM_Task,IoT event log generation for downstream process mining (discovery/conformance support),1,C02_07
+PM_Task,IoT-aware process discovery with semantic enrichment and physical validation,1,C02_10
+PM_Task,KPI/attribute selection,1,C03_09
+PM_Task,LLM-based generation/refinement of Colored Petri Net models,1,C08_04
+PM_Task,LLM-based source-code instrumentation for log generation,1,C08_01
+PM_Task,LLM-driven root-cause analysis and process optimization recommendations,1,C06_04
+PM_Task,"LLM-supported decision evaluation for multi-energy scheduling: process-mining DFG built from historical cases, conformance/path fitness of scheduling sequences, and LLM-generated counterfactual queries/alternatives",1,C08_02
+PM_Task,Log extraction/enrichment from GURI tender texts,1,C05_10
+PM_Task,Medical conformance checking of patient traces against normative rules extracted from a textual clinical guideline,1,C07_02
+PM_Task,"Mineracao de processos conversacional/exploratoria via linguagem natural: descoberta de fluxo, tempo de throughput/espera e gargalos, conformance checking, analise de variantes e geracao de relatorios.",1,C06_03
+PM_Task,Multimodal activity recognition for event-log generation and process discovery in robotic systems,1,C02_08
+PM_Task,"Multimodal predictive process monitoring: COVID-19 mortality outcome prediction from EHR traces combining chest X-rays with semantic stories of clinical events, plus XAI explanations of predictions.",1,C07_03
+PM_Task,NL-to-Python code generation for process visual analytics,1,C01_01
+PM_Task,"Natural-language Q&A/querying over event logs and process mining tool analyses, including conformance, rework and performance questions",1,C01_03
+PM_Task,Next activity prediction in predictive process monitoring using past traces and event attributes,1,C02_03
+PM_Task,Next event prediction in predictive process monitoring directly from XES-formatted event logs,1,C02_18
+PM_Task,Next timestamp prediction in business process monitoring,1,C02_17
+PM_Task,OCDFG visualization/analysis,1,C05_11
+PM_Task,Object and activity recognition from textual AWT data to construct/enrich an OCEL event log,1,C02_14
+PM_Task,"Object-centric process discovery (OC-DFG, OCPN)",1,C03_04
+PM_Task,Outcome-oriented prediction,1,C02_13
+PM_Task,Outside-in identification of process weaknesses and automatic generation of actionable process improvement suggestions that complement PM-derived insights,1,C01_12
+PM_Task,Performance analysis of automotive after-sales processes to locate delay stages and prospectively identify where ChatGPT could reduce completion time,1,C01_21
+PM_Task,Predictive benefit analysis and recommendation of analytical perspectives before process mining,1,C02_09
+PM_Task,Predictive process monitoring: next-activity and remaining-time prediction in single-task and multi-task settings,1,C02_12
+PM_Task,Predictive process monitoring: next-activity prediction under recurrent concept drift,1,C02_02
+PM_Task,Process complexity measurement from event logs (graph/sequence/variant entropy),1,C03_12
+PM_Task,Process description,1,C03_10
+PM_Task,"Process discovery (DFG, Petri net, BPMN, heuristic net, decision tree)",1,C03_06
+PM_Task,Process discovery from event logs and decision mining via PM4Py integration,1,C08_04
+PM_Task,Process mining dashboard construction,1,C03_09
+PM_Task,Process querying over textual abstractions of event logs and process models,1,C01_13
+PM_Task,Real-time surgical conformance checking comparing multimodal as-is sensor data to a BPMN reference model,1,C07_06
+PM_Task,"Review of process modeling/discovery, process analysis and optimization, execution and monitoring (anomaly detection), process mining (event-log analysis, compliance checking, querying) and datasets/benchmarks across the BPM lifecycle",1,C03_08
+PM_Task,"Semantic anomaly detection (T-SAD, A-SAD)",1,C02_16
+PM_Task,Semantic next-activity prediction (S_NAP),1,C02_11
+PM_Task,"Streamlit demo spans identification, discovery, analysis, redesign and monitoring",1,C03_08
+PM_Task,Trace-level semantic anomaly detection (T-SAD),1,C02_19
+PM_Task,Waiting-time cause analysis and decomposition,1,C01_16
+PM_Task,"Workflow-state validation, violation checking/conformance, and next-activity prediction over an enterprise workflow graph",1,C02_05
+PM_Task,activity duration summarization,1,C03_01
+PM_Task,"activity-, process- and variant-level questions including bottlenecks, rework, self-loops, transitions and variants",1,C01_09
+PM_Task,activity-level semantic anomaly detection (A-SAD),1,C02_19
+PM_Task,activity-level semantic anomaly detection (A_SAD),1,C02_11
+PM_Task,advanced analytics proposed but not evaluated,1,C03_03
+PM_Task,alignment-based conformance checking,1,C08_01
+PM_Task,also XES trace extraction from discharge letters.,1,C07_02
+PM_Task,anomaly detection of six deviation patterns,1,C06_02
+PM_Task,assessment of syntactic and semantic correctness and user satisfaction.,1,C01_07
+PM_Task,automated event-log context identification and reporting,1,C02_09
+PM_Task,automated hypothesis generation,1,C03_10
+PM_Task,bottleneck and dominant delay-path identification,1,C03_01
+PM_Task,bottleneck identification,1,C03_04
+PM_Task,code generation,1,C03_13
+PM_Task,comparison of human vs AI contribution to claim identification,1,C03_04
+PM_Task,compliance monitoring,1,C05_16
+PM_Task,conformance checking / deteccao semantica de anomalias.,1,C06_01
+PM_Task,conformance checking on generated logs,1,C08_04
+PM_Task,conformance to weighted Process Norms,1,C03_14
+PM_Task,control-flow anomaly detection,1,C08_01
+PM_Task,declarative process specification comprehension and generation,1,C01_04
+PM_Task,"descriptive analysis of waiting-time magnitude, causes, and resources",1,C01_16
+PM_Task,descriptive and conformance/anomaly questions,1,C01_13
+PM_Task,descriptive questions over event logs/process models,1,C03_06
+PM_Task,"deviation alerts, guidance and querying of monitored surgical aspects.",1,C07_06
+PM_Task,deviation and performance scoring,1,C03_14
+PM_Task,discovery,1,C03_13
+PM_Task,entry-barrier reduction,1,C03_09
+PM_Task,event log filtering and log-delta analysis,1,C03_12
+PM_Task,expert validation and iterative refinement of the extraction configuration.,1,C07_01
+PM_Task,explanation and interpretation of PM visualizations,1,C03_10
+PM_Task,explanation of PM metrics and cluster differences,1,C01_06
+PM_Task,extraction of process-relevant constraints,1,C03_07
+PM_Task,fairness/bias detection,1,C03_10
+PM_Task,feasibility assessment for prescriptive-model creation,1,C03_07
+PM_Task,fuzzy runtime verification,1,C08_01
+PM_Task,geracao de restricoes DECLARE a partir de repositorio de modelos (descoberta declarativa) para explicar comportamento indesejado.,1,C06_09
+PM_Task,hypothesis formulation and SQL verification against the full event log.,1,C01_13
+PM_Task,hypothesis formulation with SQL verification,1,C03_13
+PM_Task,hypothesis generation,1,C03_03
+PM_Task,improvement recommendation,1,C03_01
+PM_Task,journey-to-process mapping onto BPMN activities/DFG nodes,1,C03_11
+PM_Task,log extraction and verification (OCEL 2.0),1,C03_04
+PM_Task,log/artifact abstraction,1,C03_13
+PM_Task,multi-step state prediction handled by the MECM model,1,C08_02
+PM_Task,natural-language configuration of dashboard components,1,C03_09
+PM_Task,natural-language-to-SQL translation for process mining questions,1,C01_22
+PM_Task,next activity prediction in predictive process monitoring with semantic status annotation,1,C02_13
+PM_Task,object-centric event log (OCEL) generation,1,C08_04
+PM_Task,performance analysis,1,C05_14
+PM_Task,performance/bottleneck analysis,1,C06_04
+PM_Task,performance/scalability analysis,1,C03_04
+PM_Task,predictive monitoring,1,C03_02
+PM_Task,predictive monitoring of duration,1,C05_10
+PM_Task,prescriptive recommendation of process redesign options to reduce waiting time.,1,C01_16
+PM_Task,"problem identification (inefficiencies, audit risks)",1,C03_06
+PM_Task,process automation including exploratory LLM use in BPM for conversational/natural-language automation of BPM tasks,1,C03_12
+PM_Task,process discovery comparison,1,C03_03
+PM_Task,process enhancement/performance analysis,1,C03_02
+PM_Task,process improvement,1,C03_10
+PM_Task,process modeling (BPMN and declarative constraints),1,C03_10
+PM_Task,process-discovery algorithm evaluation via the Path Conformance Indicator (PCI).,1,C07_04
+PM_Task,process-topic classification,1,C03_11
+PM_Task,prompt design for process model refinement,1,C01_07
+PM_Task,querying via text-to-SQL,1,C03_10
+PM_Task,"querying, performance analysis, prediction, and visual reporting over event logs.",1,C01_01
+PM_Task,"question understanding, bottleneck/conformance querying, and prompt/orchestration engineering.",1,C01_22
+PM_Task,recommendation of process redesign options to reduce waiting time,1,C01_18
+PM_Task,report generation,1,C03_03
+PM_Task,reporting integrated insights,1,C03_11
+PM_Task,"review of GenAI/LLM uses for process understanding, prediction, anomaly detection and querying",1,C03_05
+PM_Task,root cause analysis,1,C03_10
+PM_Task,root-cause analysis of inefficiencies,1,C03_14
+PM_Task,root-cause and process-improvement questions,1,C01_13
+PM_Task,rule-based decision support for audit/compliance,1,C08_03
+PM_Task,semantic enrichment,1,C03_02
+PM_Task,semantic equivalence checking relevant to conformance-oriented process mining.,1,C01_04
+PM_Task,"semantic process discovery (S-DFD, S-PTD)",1,C02_16
+PM_Task,sensor-to-event log generation,1,C03_02
+PM_Task,stochastic replay,1,C08_04
+PM_Task,structurization/enrichment of trace records,1,C08_03
+PM_Task,time-performance analysis,1,C03_12
+PM_Task,trace-level semantic anomaly detection (T_SAD),1,C02_11
+PM_Task,transfer probe on the BPIC 2012 loan-decision event log,1,C08_03
+PM_Task,variant analysis,1,C05_10
+PM_Task,variant and duration analysis,1,C05_16

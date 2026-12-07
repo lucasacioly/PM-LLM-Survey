@@ -1,0 +1,95 @@
+{
+  "generated_on": "2026-11-22",
+  "source_files": [
+    "c01_triage_extraction.csv",
+    "c02_triage_extraction.csv",
+    "c03_triage_extraction.csv",
+    "c04_triage_extraction.csv",
+    "c05_triage_extraction.csv",
+    "c06_triage_extraction.csv",
+    "c07_triage_extraction.csv",
+    "c08_triage_extraction.csv"
+  ],
+  "expected": {
+    "records": 131,
+    "full_text_available": 98,
+    "no_pdf": 33,
+    "include": 97,
+    "exclude": 34,
+    "excluded_after_full_text": 1
+  },
+  "totals": {
+    "records": 131,
+    "full_text_available": 98,
+    "no_pdf": 33,
+    "include": 97,
+    "exclude": 34,
+    "excluded_after_full_text": 1
+  },
+  "per_cluster": {
+    "C01": {
+      "records": 28,
+      "full_text_available": 22,
+      "no_pdf": 6,
+      "include": 22,
+      "exclude": 6
+    },
+    "C02": {
+      "records": 24,
+      "full_text_available": 20,
+      "no_pdf": 4,
+      "include": 19,
+      "exclude": 5
+    },
+    "C03": {
+      "records": 22,
+      "full_text_available": 14,
+      "no_pdf": 8,
+      "include": 14,
+      "exclude": 8
+    },
+    "C04": {
+      "records": 18,
+      "full_text_available": 13,
+      "no_pdf": 5,
+      "include": 13,
+      "exclude": 5
+    },
+    "C05": {
+      "records": 14,
+      "full_text_available": 10,
+      "no_pdf": 4,
+      "include": 10,
+      "exclude": 4
+    },
+    "C06": {
+      "records": 12,
+      "full_text_available": 9,
+      "no_pdf": 3,
+      "include": 9,
+      "exclude": 3
+    },
+    "C07": {
+      "records": 8,
+      "full_text_available": 6,
+      "no_pdf": 2,
+      "include": 6,
+      "exclude": 2
+    },
+    "C08": {
+      "records": 5,
+      "full_text_available": 4,
+      "no_pdf": 1,
+      "include": 4,
+      "exclude": 1
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "C05_20: Read_Order preenchido do master",
+    "C05_21: Read_Order preenchido do master",
+    "C05_22: Read_Order preenchido do master",
+    "C05_23: Read_Order preenchido do master"
+  ],
+  "balanced": true
+}

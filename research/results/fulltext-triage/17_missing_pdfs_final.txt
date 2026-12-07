@@ -1,0 +1,39 @@
+# PDFs ausentes após a triagem de full text (2026-11-22)
+
+Total: 33 registros.
+
+| ID | Cluster | Título |
+|---|---|---|
+| C01_24 | C01 | Applying Text-to-SQL in Process Mining: Leveraging Natural Language for Data Insights |
+| C01_25 | C01 | Bridging the Interpretability Gap in Process Mining: A Comprehensive Approach Combining Explainable Clustering and Generative AI |
+| C01_26 | C01 | Revealing the Unspoken: Using LLMs to Mobilize and Enrich Tacit Knowledge in Event Logs of Knowledge-Intensive Processes |
+| C01_27 | C01 | Enhancing Process Mining through LLMs: A User-Centric Approach |
+| C01_28 | C01 | From Data to Actionable Insights: Utilizing AI and Process Mining in Manufacturing Processes |
+| C01_15 | C01 | Leveraging LLMs for Context-Aware Process Mining and Analysis on Multi-Source Data |
+| C02_22 | C02 | A Systematic Review of Generative AI Applications in Process Mining: Techniques, Challenges, and Future Directions |
+| C02_04 | C02 | Enhancing Predictive Process Monitoring on Small-Scale Event Logs Using LLMs |
+| C02_23 | C02 | Enhancement of Low-Level Event Abstraction with Large Language Models (LLMs) |
+| C02_24 | C02 | SWDG: Service Workflow Deep Generation Using Large Language Model and Graph Neural Network |
+| C03_15 | C03 | Bridging Object-Centric Process Mining and LLM-Based Multi-Agent Systems: A Systematic Literature Review |
+| C03_16 | C03 | Extracting Multi-Destination Tourism Flows Using LLM-Driven Process Mining: A Case Study of Structural Shifts in Thai Domestic Travel via Social Media Group Before-, During-, and After COVID-19 |
+| C03_17 | C03 | Evaluation of Integrating LLMs with Telemetry Data from Optical Networks |
+| C03_18 | C03 | Integration of LLM and RAG to Enhance Process Mining for Open Library Book Loans |
+| C03_19 | C03 | Reimagining Business Processes with Large Language Models |
+| C03_20 | C03 | Toward Reusable Engineering Knowledge: Generalizing Processes in Digital Triplet Environments with LLMs |
+| C03_21 | C03 | IPMD: Intentional Process Model Discovery from Event Logs |
+| C03_22 | C03 | Process Mining Techniques Utilizing ChatGPT: A Comparative Analysis with Disco Software on Call Center Log Data |
+| C04_14 | C04 | Evaluation of an Architecture for an LLM-Based Analytics System for Exploratory Process Mining |
+| C04_15 | C04 | Transparent AI Feedback via Process-Aware Modeling: An Educational Middleware Approach |
+| C04_16 | C04 | AI- Powered Workflow Visualization from PDF Documents through LLM- Driven Automation |
+| C04_17 | C04 | Leveraging LLMs to Discover Causal Dependencies: A Case Study on a University Program |
+| C04_18 | C04 | LLM-Driven Knowledge Extraction in Temporal and Description Logics |
+| C05_20 | C05 | A Local LLM Based Pipeline for Fusing Textual Error Reports and Event Logs for Process Mining |
+| C05_21 | C05 | LLM-Driven Event Log Generation from Forensic Cases: A Comparative Study of ChatGPT, Claude, and Gemini |
+| C05_22 | C05 | Zero-Shot Approaches for the Extraction of Event Logs from Medical Notes |
+| C05_23 | C05 | Social Network Mining from Natural Language Text and Event Logs for Compliance Deviation Detection |
+| C06_10 | C06 | MALL: A Mamba-Based Autoencoder Enhanced by an LLM for Multi-Perspective Business Process Anomaly Detection |
+| C06_11 | C06 | Towards Agentic AI for Event Log Data Quality Assessment |
+| C06_12 | C06 | ProM-Ex: An Explainable Framework for Anomaly Detection in Process Mining Using Large Language Models |
+| C07_07 | C07 | LLM-Assisted Conformance Checking for Medical Processes |
+| C07_08 | C07 | Multimodal Interpretable Feedback for Phlebotomy Training: A Conformance-Oriented Prototype with Time-Aligned Video and LLM-Based Reports |
+| C08_05 | C08 | Performance Evaluation of LLMs for Generating and Enriching Application Behavioural Automata |

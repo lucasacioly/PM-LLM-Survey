@@ -1,6 +1,16 @@
-# Fila de leitura da triagem de full text (etapa 16)
+# Fila de leitura da triagem de full text (etapa 16) — com desfecho da etapa 17
 
 **Registros:** 131 · **Grupos:** 8 · **Embeddings:** `all-MiniLM-L6-v2` · **PCA(5)** → **KMeans(k=8, n_init=100, seed=0)**
+
+> **Desfecho da triagem (2026-11-22):** 131 registros · 98 PDFs lidos ·
+> 97 INCLUDE · 34 EXCLUDE (33 sem PDF + `C02_01`). As colunas `decisão` abaixo
+> preservam o resultado histórico de título/resumo (`aprovado`/`indeciso`);
+> a decisão final de full text está em
+> `research/results/fulltext-triage/17_unified_triage_extraction.csv`.
+>
+> **Por cluster (registros / full text / INCLUDE / EXCLUDE):** C01 28/22/22/6 ·
+> C02 24/20/19/5 · C03 22/14/14/8 · C04 18/13/13/5 · C05 14/10/10/4 ·
+> C06 12/9/9/3 · C07 8/6/6/2 · C08 5/4/4/1.
 
 Agrupamento por proximidade semântica de `Title + Keywords + Abstract`, para tornar a
 leitura de full text mais barata: papers com a mesma tarefa de PM e o mesmo tipo de
@@ -9,6 +19,28 @@ nenhum registro foi excluído. Os 69 rejeitados da triagem de título/resumo nã
 
 Dentro de cada grupo, a ordem é ano decrescente. `indeciso` = precisa de nova triagem
 de título/resumo; `aprovado` = segue para leitura do PDF.
+
+## Correções e recuperações (2026-11-22)
+
+- **C02_11** (C02, #12): o PDF antes mapeado era de Bibalan et al.
+  (arXiv:2512.19841v1). O PDF correto de Su et al., *An Adaptive Multi-Agent
+  Framework for Semantic-Aware Process Mining* (DOI
+  `10.3390/computers14110481`), foi recuperado via UTS Open Access; título,
+  autores e DOI foram validados e o texto reextraído com `pdftotext -layout`.
+  Decisão final mantida em **INCLUDE**.
+- **C01_15** (C01, #20) e **C02_04** (C02, #5): falha de recuperação de PDF;
+  ambos `EXCLUDE` por `Full text unavailable`. Os PDFs/textos/figuras inválidos
+  (paper errado em C01_15, texto duplicado de C02_13 em C02_04) foram movidos
+  para `research/results/fulltext-triage/quarantine/`.
+- **C02_07** (C02, #8): título e autores corrigidos a partir do full text
+  (El Kodssi; Sbai; Ait Manssour; DOI `10.1007/s44443-026-00700-y`); a versão
+  anterior era uma paráfrase incorreta. Permanece **INCLUDE**.
+- **C03_08** (C03, #14): typo corrigido nesta folha e no master
+  (`Business ProcessManagement` → `Business Process Management`); autores
+  completos recuperados do full text. Permanece **INCLUDE**.
+
+Detalhes e hashes em
+`research/results/fulltext-triage/17_pdf_recovery_attempts.md`.
 
 ## C01 — 28 papers
 
@@ -121,7 +153,7 @@ Arquivo: `clusters/C02_predictive_monitoring_predictive_monitoring_pred.csv`
 | 11 | 2025 | aprovado | Reimagining Business Processes with Large Language Models | Proceedings - 2025 IEEE 49th Annual Computers, Software, and Applications Conference, COMPSAC 2025 |
 | 12 | 2025 | indeciso | Toward Reusable Engineering Knowledge: Generalizing Processes in Digital Triplet Environments with LLMs | 11th International Conference on Leading Edge Manufacturing in 21st Century, LEM 2025 |
 | 13 | 2025 | indeciso | Unlocking Sustainability Compliance: Characterizing the EU Taxonomy for Business Process Management | Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) |
-| 14 | 2025 | indeciso | Utilizing Large Language Models in Business ProcessManagement: Applications and Challenges | Journal of Computer Science |
+| 14 | 2025 | indeciso | Utilizing Large Language Models in Business Process Management: Applications and Challenges | Journal of Computer Science |
 | 15 | 2024 | indeciso | Building Process Mining Dashboards Manually or AI-assisted with Celonis Views | CEUR Workshop Proceedings |
 | 16 | 2024 | indeciso | Evaluating Large Language Models in Process Mining: Capabilities, Benchmarks, and Evaluation Strategies | Lecture Notes in Business Information Processing |
 | 17 | 2024 | aprovado | IPMD: Intentional Process Model Discovery from Event Logs | Lecture Notes in Business Information Processing |

@@ -1,0 +1,1312 @@
+[
+  {
+    "Title": "Leveraging large language models for agentic process analytics assistants: Assessing accuracy in process mining tasks",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Leveraging large language models for agentic process analytics assistants Assessing accuracy in process mining tasks.pdf",
+    "PDF_Name": "Leveraging large language models for agentic process analytics assistants Assessing accuracy in process mining tasks.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "EXPERT SYSTEMS WITH APPLICATIONS"
+  },
+  {
+    "Title": "Development and Evaluation of an Interactive Web Interface for BPMN Elements Identification from Natural Language Text",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Development and Evaluation of an Interactive Web Interface for BPMN Elements Identification from Natural Language Text.pdf",
+    "PDF_Name": "Development and Evaluation of an Interactive Web Interface for BPMN Elements Identification from Natural Language Text.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Procedia Computer Science"
+  },
+  {
+    "Title": "Locally Hosted Conversational Process Mining for Production Data via Graph-based Retrieval-Augmented Generation (GraphRAG)",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Locally Hosted Conversational Process Mining for Production Data via Graph-based Retrieval-Augmented Generation (GraphRAG).pdf",
+    "PDF_Name": "Locally Hosted Conversational Process Mining for Production Data via Graph-based Retrieval-Augmented Generation (GraphRAG).pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Journal of Mechanical Engineering"
+  },
+  {
+    "Title": "PM-LLM-Benchmark: Evaluating Large Language Models on Process Mining Tasks",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/PM-LLM-Benchmark Evaluating Large Language Models on Process Mining Tasks.pdf",
+    "PDF_Name": "PM-LLM-Benchmark Evaluating Large Language Models on Process Mining Tasks.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Process Copilots: Scaling Process Mining Through Conversational Interfaces",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Process Copilots Scaling Process Mining Through Conversational Interfaces.pdf",
+    "PDF_Name": "Process Copilots Scaling Process Mining Through Conversational Interfaces.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Revealing the Unspoken: Using LLMs to Mobilize and Enrich Tacit Knowledge in Event Logs of Knowledge-Intensive Processes",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Americas Conference on Information Systems, AMCIS 2025"
+  },
+  {
+    "Title": "Tell Me What to Do: Automatically Generating Process Improvement Suggestions",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Tell Me What to Do Automatically Generating Process Improvement Suggestions.pdf",
+    "PDF_Name": "Tell Me What to Do Automatically Generating Process Improvement Suggestions.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Proceedings of the Annual Hawaii International Conference on System Sciences"
+  },
+  {
+    "Title": "Abstractions, Scenarios, and Prompt Definitions for Process Mining with LLMs: A Case Study",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Abstractions, Scenarios, and Prompt Definitions for Process Mining with LLMs A Case Study.pdf",
+    "PDF_Name": "Abstractions, Scenarios, and Prompt Definitions for Process Mining with LLMs A Case Study.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Conversational Systems for AI-Augmented Business Process Management",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Conversational Systems for AI-Augmented Business Process Management.pdf",
+    "PDF_Name": "Conversational Systems for AI-Augmented Business Process Management.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Enhancing Process Mining through LLMs: A User-Centric Approach",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "2024 IEEE 8th International Conference on Information and Communication Technology, CICT 2024"
+  },
+  {
+    "Title": "From Data to Actionable Insights: Utilizing AI and Process Mining in Manufacturing Processes",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Applying Text-to-SQL in Process Mining: Leveraging Natural Language for Data Insights",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Networks and Systems"
+  },
+  {
+    "Title": "Leveraging LLMs for Context-Aware Process Mining and Analysis on Multi-Source Data",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": "",
+    "PDF_Name": "",
+    "PDF_Location": "",
+    "Venue": "2024 IEEE 8th International Conference on Information and Communication Technology, CICT 2024"
+  },
+  {
+    "Title": "LLM-Assisted Optimization of Waiting Time in Business Processes: A Prompting Method",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/LLM-Assisted Optimization of Waiting Time in Business Processes A Prompting Method.pdf",
+    "PDF_Name": "LLM-Assisted Optimization of Waiting Time in Business Processes A Prompting Method.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "ProcessTBench: An LLM Plan Generation Dataset for Process Mining",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/ProcessTBench An LLM Plan Generation Dataset for Process Mining.pdf",
+    "PDF_Name": "ProcessTBench An LLM Plan Generation Dataset for Process Mining.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Redesigning Business Processes to Reduce Waiting Times Using Large Language Models",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Redesigning Business Processes to Reduce Waiting Times Using Large Language Models.pdf",
+    "PDF_Name": "Redesigning Business Processes to Reduce Waiting Times Using Large Language Models.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Revolutionizing Process Mining: A Novel Architecture for ChatGPT Integration and Enhanced User Experience through Optimized Prompt Engineering",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Revolutionizing Process Mining A Novel Architecture for ChatGPT Integration and Enhanced User Experience through Optimized Prompt Engineering.pdf",
+    "PDF_Name": "Revolutionizing Process Mining A Novel Architecture for ChatGPT Integration and Enhanced User Experience through Optimized Prompt Engineering.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Stakeholder-specific Jargon-based Representation of Multimodal Data within Business Process",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Stakeholder-specific Jargon-based Representation of Multimodal Data within Business Process.pdf",
+    "PDF_Name": "Stakeholder-specific Jargon-based Representation of Multimodal Data within Business Process.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "The Role of ChatGPT in Elevating Customer Experience and Efficiency in Automotive After-Sales Business Processes",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/The Role of ChatGPT in Elevating Customer Experience and Efficiency in Automotive After-Sales Business Processes.pdf",
+    "PDF_Name": "The Role of ChatGPT in Elevating Customer Experience and Efficiency in Automotive After-Sales Business Processes.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Applied System Innovation"
+  },
+  {
+    "Title": "Chit-Chat or Deep Talk: Prompt Engineering for Process Mining",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Chit-Chat or Deep Talk Prompt Engineering for Process Mining.pdf",
+    "PDF_Name": "Chit-Chat or Deep Talk Prompt Engineering for Process Mining.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "A Case for Business Process-Specific Foundation Models",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/A Case for Business Process-Specific Foundation Models.pdf",
+    "PDF_Name": "A Case for Business Process-Specific Foundation Models.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Bridging the Interpretability Gap in Process Mining: A Comprehensive Approach Combining Explainable Clustering and Generative AI",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Communications in Computer and Information Science"
+  },
+  {
+    "Title": "A Proposal For Handling Query Ambiguity For Process Mining Tasks",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/A Proposal For Handling Query Ambiguity For Process Mining Tasks.pdf",
+    "PDF_Name": "A Proposal For Handling Query Ambiguity For Process Mining Tasks.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "An LLM-Based Q&A Natural Language Interface to Process Mining",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/An LLM-Based Q&A Natural Language Interface to Process Mining.pdf",
+    "PDF_Name": "An LLM-Based Q&A Natural Language Interface to Process Mining.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Are Large Language Models Fluent in Declarative Process Mining?",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Are Large Language Models Fluent in Declarative Process Mining.pdf",
+    "PDF_Name": "Are Large Language Models Fluent in Declarative Process Mining.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "IJCAI International Joint Conference on Artificial Intelligence"
+  },
+  {
+    "Title": "Bridging Domain Knowledge and Process Discovery Using Large Language Models",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Bridging Domain Knowledge and Process Discovery Using Large Language Models.pdf",
+    "PDF_Name": "Bridging Domain Knowledge and Process Discovery Using Large Language Models.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "ClustXRAI: Interactive Cluster Exploration and Explanation for Process Mining with Generative AI",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/ClustXRAI Interactive Cluster Exploration and Explanation for Process Mining with Generative AI.pdf",
+    "PDF_Name": "ClustXRAI Interactive Cluster Exploration and Explanation for Process Mining with Generative AI.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Conversationally Actionable Process Model Creation",
+    "Cluster_ID": "C01",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C01/Conversationally Actionable Process Model Creation.pdf",
+    "PDF_Name": "Conversationally Actionable Process Model Creation.pdf",
+    "PDF_Location": "baseline/C01",
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "A Systematic Review of Generative AI Applications in Process Mining: Techniques, Challenges, and Future Directions",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "2026 2nd International Conference on Computational Intelligence Approaches and Applications, ICCIAA 2026 - Proceedings"
+  },
+  {
+    "Title": "Predicting Benefits from Event Logs using Generative AI",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Predicting Benefits from Event Logs using Generative AI.pdf",
+    "PDF_Name": "Predicting Benefits from Event Logs using Generative AI.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "APIT 2026 - Proceedings of 2026 8th Asia Pacific Information Technology Conference"
+  },
+  {
+    "Title": "PRISMA: Physically-Aware Reasoning and Intelligent Semantic Mining Architecture for IoT Process Discovery Using Deep Learning and Large Language Models",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/PRISMA Physically-Aware Reasoning and Intelligent Semantic Mining Architecture for IoT Process Discovery Using Deep Learning and Large Language Models.pdf",
+    "PDF_Name": "PRISMA Physically-Aware Reasoning and Intelligent Semantic Mining Architecture for IoT Process Discovery Using Deep Learning and Large Language Models.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "IEEE Access"
+  },
+  {
+    "Title": "An Adaptive Multi-Agent Framework for Semantic-Aware Process Mining",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/An Adaptive Multi-Agent Framework for Semantic-Aware Process Mining.pdf",
+    "PDF_Name": "An Adaptive Multi-Agent Framework for Semantic-Aware Process Mining.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Computers"
+  },
+  {
+    "Title": "Domain Adaptation of LLMs for Process Data",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Domain Adaptation of LLMs for Process Data.pdf",
+    "PDF_Name": "Domain Adaptation of LLMs for Process Data.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Enhancement of Low-Level Event Abstraction with Large Language Models (LLMs)",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Enhancing Predictive Process Monitoring Using Semantic Information",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Enhancing Predictive Process Monitoring Using Semantic Information.pdf",
+    "PDF_Name": "Enhancing Predictive Process Monitoring Using Semantic Information.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "ExOAR: Expert-Guided Object and Activity Recognition from Textual Data",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/ExOAR Expert-Guided Object and Activity Recognition from Textual Data.pdf",
+    "PDF_Name": "ExOAR Expert-Guided Object and Activity Recognition from Textual Data.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "LLM-Based Event Abstraction and Integration for IoT-Sourced Logs",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/LLM-Based Event Abstraction and Integration for IoT-Sourced Logs.pdf",
+    "PDF_Name": "LLM-Based Event Abstraction and Integration for IoT-Sourced Logs.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "LLMs that Understand Processes: Instruction-tuning for Semantics-Aware Process Mining",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/LLMs that Understand Processes Instruction-tuning for Semantics-Aware Process Mining.pdf",
+    "PDF_Name": "LLMs that Understand Processes Instruction-tuning for Semantics-Aware Process Mining.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Proceedings - 2025 7th International Conference on Process Mining, ICPM 2025"
+  },
+  {
+    "Title": "Next timestamp prediction in business process monitoring using large language models",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Next timestamp prediction in business process monitoring using large language models.pdf",
+    "PDF_Name": "Next timestamp prediction in business process monitoring using large language models.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Proceedings of SPIE - The International Society for Optical Engineering"
+  },
+  {
+    "Title": "An In-Context Foundation Model for Predictive Process Monitoring on Event Logs",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/An In-Context Foundation Model for Predictive Process Monitoring on Event Logs.pdf",
+    "PDF_Name": "An In-Context Foundation Model for Predictive Process Monitoring on Event Logs.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "IEEE Access"
+  },
+  {
+    "Title": "Straight Outta Logs: Can Large Language Models Overcome Preprocessing in Next Event Prediction?",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Straight Outta Logs Can Large Language Models Overcome Preprocessing in Next Event Prediction.pdf",
+    "PDF_Name": "Straight Outta Logs Can Large Language Models Overcome Preprocessing in Next Event Prediction.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Evaluating the Ability of LLMs to Solve Semantics-Aware Process Mining Tasks",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Evaluating the Ability of LLMs to Solve Semantics-Aware Process Mining Tasks.pdf",
+    "PDF_Name": "Evaluating the Ability of LLMs to Solve Semantics-Aware Process Mining Tasks.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Proceedings - 2024 6th International Conference on Process Mining, ICPM 2024"
+  },
+  {
+    "Title": "LLMs and Process Mining: Challenges in RPA",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/LLMs and Process Mining Challenges in RPA.pdf",
+    "PDF_Name": "LLMs and Process Mining Challenges in RPA.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "SWDG: Service Workflow Deep Generation Using Large Language Model and Graph Neural Network",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Proceedings - 2024 IEEE International Conference on Software Services Engineering, SSE 2024"
+  },
+  {
+    "Title": "Work Tagger: A Labelling Companion",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Work Tagger A Labelling Companion.pdf",
+    "PDF_Name": "Work Tagger A Labelling Companion.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Efficient Online Continual Foundation Model Fine-Tuning for Predictive Process Monitoring",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Efficient Online Continual Foundation Model Fine-Tuning for Predictive Process Monitoring.pdf",
+    "PDF_Name": "Efficient Online Continual Foundation Model Fine-Tuning for Predictive Process Monitoring.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Enhancing next activity prediction in process mining with Retrieval-Augmented Generation",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Enhancing next activity prediction in process mining with Retrieval-Augmented Generation.pdf",
+    "PDF_Name": "Enhancing next activity prediction in process mining with Retrieval-Augmented Generation.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Information Systems"
+  },
+  {
+    "Title": "Enhancing Predictive Process Monitoring on Small-Scale Event Logs Using LLMs",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": "",
+    "PDF_Name": "",
+    "PDF_Location": "",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "GRAG4PM: Graph Retrieval Augmented Generation Framework Adapted for Process Mining",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/GRAG4PM Graph Retrieval Augmented Generation Framework Adapted for Process Mining.pdf",
+    "PDF_Name": "GRAG4PM Graph Retrieval Augmented Generation Framework Adapted for Process Mining.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Applied Sciences (Switzerland)"
+  },
+  {
+    "Title": "IoT Miner – Intelligent Extraction of Event Logs from Sensor Data for Process Mining",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Brzychczy et al. - 2026 - IoT Miner - Intelligent Extraction of Event Logs from Sensor Data for Process Mining.pdf",
+    "PDF_Name": "Brzychczy et al. - 2026 - IoT Miner - Intelligent Extraction of Event Logs from Sensor Data for Process Mining.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "MEGAEL: automated multimodal event generation for IoT-driven process mining using generative AI",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/MEGAEL automated multimodal event generation for IoT-driven process mining using generative AI.pdf",
+    "PDF_Name": "MEGAEL automated multimodal event generation for IoT-driven process mining using generative AI.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Journal of King Saud University - Computer and Information Sciences"
+  },
+  {
+    "Title": "Multimodal Zero-Shot Activity Recognition for Process Mining of Robotic Systems",
+    "Cluster_ID": "C02",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C02/Multimodal Zero-Shot Activity Recognition for Process Mining of Robotic Systems.pdf",
+    "PDF_Name": "Multimodal Zero-Shot Activity Recognition for Process Mining of Robotic Systems.pdf",
+    "PDF_Location": "baseline/C02",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "An Automating Tendering Performance Interpretation via Process Mining and an LLM-Based Agent",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/An Automating Tendering Performance Interpretation via Process Mining and an LLM-Based Agent.pdf",
+    "PDF_Name": "An Automating Tendering Performance Interpretation via Process Mining and an LLM-Based Agent.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "Engineering, Technology and Applied Science Research"
+  },
+  {
+    "Title": "Providing Domain Knowledge for Process Mining with ReWOO-Based Agents",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/Providing Domain Knowledge for Process Mining with ReWOO-Based Agents.pdf",
+    "PDF_Name": "Providing Domain Knowledge for Process Mining with ReWOO-Based Agents.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Reimagining Business Processes with Large Language Models",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Proceedings - 2025 IEEE 49th Annual Computers, Software, and Applications Conference, COMPSAC 2025"
+  },
+  {
+    "Title": "Toward Reusable Engineering Knowledge: Generalizing Processes in Digital Triplet Environments with LLMs",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "11th International Conference on Leading Edge Manufacturing in 21st Century, LEM 2025"
+  },
+  {
+    "Title": "Unlocking Sustainability Compliance: Characterizing the EU Taxonomy for Business Process Management",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/Unlocking Sustainability Compliance Characterizing the EU Taxonomy for Business Process Management.pdf",
+    "PDF_Name": "Unlocking Sustainability Compliance Characterizing the EU Taxonomy for Business Process Management.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+  },
+  {
+    "Title": "Utilizing Large Language Models in Business ProcessManagement: Applications and Challenges",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/related-work/Utilizing Large Language Models in Business ProcessManagement Applications and Challenges.pdf",
+    "PDF_Name": "Utilizing Large Language Models in Business ProcessManagement Applications and Challenges.pdf",
+    "PDF_Location": "related-work",
+    "Venue": "Journal of Computer Science"
+  },
+  {
+    "Title": "Building Process Mining Dashboards Manually or AI-assisted with Celonis Views",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/Building Process Mining Dashboards Manually or AI-assisted with Celonis Views.pdf",
+    "PDF_Name": "Building Process Mining Dashboards Manually or AI-assisted with Celonis Views.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Evaluating Large Language Models in Process Mining: Capabilities, Benchmarks, and Evaluation Strategies",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/Evaluating Large Language Models in Process Mining Capabilities, Benchmarks, and Evaluation Strategies.pdf",
+    "PDF_Name": "Evaluating Large Language Models in Process Mining Capabilities, Benchmarks, and Evaluation Strategies.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "IPMD: Intentional Process Model Discovery from Event Logs",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Journey-to-Process Analytics: Fusing Experience with Operations Data",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/Journey-to-Process Analytics Fusing Experience with Operations Data.pdf",
+    "PDF_Name": "Journey-to-Process Analytics Fusing Experience with Operations Data.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Measuring, Analyzing and Managing Process Complexity (Extended Abstract)",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/Measuring, Analyzing and Managing Process Complexity (Extended Abstract).pdf",
+    "PDF_Name": "Measuring, Analyzing and Managing Process Complexity (Extended Abstract).pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Bridging Object-Centric Process Mining and LLM-Based Multi-Agent Systems: A Systematic Literature Review",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "2026 IEEE Jordan Conference on Applied Electrical Engineering and Computing Technologies (AEECT)"
+  },
+  {
+    "Title": "PM4Py.LLM: a Comprehensive Module for Implementing PM on LLMs",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/PM4Py.LLM a Comprehensive Module for Implementing PM on LLMs.pdf",
+    "PDF_Name": "PM4Py.LLM a Comprehensive Module for Implementing PM on LLMs.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Process Mining Techniques Utilizing ChatGPT: A Comparative Analysis with Disco Software on Call Center Log Data",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "International Conference on ICT and Knowledge Engineering"
+  },
+  {
+    "Title": "WISE: Unraveling Business Process Metrics with Domain Knowledge",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/WISE Unraveling Business Process Metrics with Domain Knowledge.pdf",
+    "PDF_Name": "WISE Unraveling Business Process Metrics with Domain Knowledge.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Convergence of Large Language Models, Internet of Things, and Process Mining: A Systematic Literature Review",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/related-work/Convergence of Large Language Models, Internet of Things, and Process Mining A Systematic Literature Review.pdf",
+    "PDF_Name": "Convergence of Large Language Models, Internet of Things, and Process Mining A Systematic Literature Review.pdf",
+    "PDF_Location": "related-work",
+    "Venue": "IEEE Access"
+  },
+  {
+    "Title": "Extracting Multi-Destination Tourism Flows Using LLM-Driven Process Mining: A Case Study of Structural Shifts in Thai Domestic Travel via Social Media Group Before-, During-, and After COVID-19",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "KST 2026 - 18th International Conference on Knowledge and Smart Technology"
+  },
+  {
+    "Title": "HealthProcessAI: a technical framework and proof-of-concept for LLM-enhanced healthcare process mining",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/HealthProcessAI a technical framework and proof-of-concept for LLM-enhanced healthcare process mining.pdf",
+    "PDF_Name": "HealthProcessAI a technical framework and proof-of-concept for LLM-enhanced healthcare process mining.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "Frontiers in Artificial Intelligence"
+  },
+  {
+    "Title": "AI-Enhanced Business Process Automation: A Case Study in the Insurance Domain Using Object-Centric Process Mining",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/AI-Enhanced Business Process Automation A Case Study in the Insurance Domain Using Object-Centric Process Mining.pdf",
+    "PDF_Name": "AI-Enhanced Business Process Automation A Case Study in the Insurance Domain Using Object-Centric Process Mining.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Bridging the Gap Between Traditional Process Mining and Object-Centric Process Mining †",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C03/Bridging the Gap Between Traditional Process Mining and Object-Centric Process Mining.pdf",
+    "PDF_Name": "Bridging the Gap Between Traditional Process Mining and Object-Centric Process Mining.pdf",
+    "PDF_Location": "baseline/C03",
+    "Venue": "Engineering Proceedings"
+  },
+  {
+    "Title": "Evaluation of Integrating LLMs with Telemetry Data from Optical Networks",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "2025 IEEE International Conference on Machine Learning for Communication and Networking, ICMLCN 2025"
+  },
+  {
+    "Title": "Integration of LLM and RAG to Enhance Process Mining for Open Library Book Loans",
+    "Cluster_ID": "C03",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "International Conference on Computer and Applications, ICCA 2025 - Proceedings"
+  },
+  {
+    "Title": "A conversational tool for AI-driven feedback for UML modeling",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/A conversational tool for AI-driven feedback for UML modeling.pdf",
+    "PDF_Name": "A conversational tool for AI-driven feedback for UML modeling.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "Software and Systems Modeling"
+  },
+  {
+    "Title": "AI- Powered Workflow Visualization from PDF Documents through LLM- Driven Automation",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "IEEE International Conference on Innovate for Humanitarian: Tech Solutions for Global Challenge, ICIH 2025"
+  },
+  {
+    "Title": "Knowledge-Driven Hallucination in Large Language Models: An Empirical Study on Process Modeling",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Knowledge-Driven Hallucination in Large Language Models An Empirical Study on Process Modeling.pdf",
+    "PDF_Name": "Knowledge-Driven Hallucination in Large Language Models An Empirical Study on Process Modeling.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Leveraging LLMs to Discover Causal Dependencies: A Case Study on a University Program",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "LLM-Driven Knowledge Extraction in Temporal and Description Logics",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "Petri Net of Thoughts: A Structure-Enhanced Prompting Approach for Process-Aware Artificial Intelligence",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Petri Net of Thoughts A Structure-Enhanced Prompting Approach for Process-Aware Artificial Intelligence.pdf",
+    "PDF_Name": "Petri Net of Thoughts A Structure-Enhanced Prompting Approach for Process-Aware Artificial Intelligence.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "Lecture Notes in Informatics (LNI), Proceedings - Series of the Gesellschaft fur Informatik (GI)"
+  },
+  {
+    "Title": "Mining Epistemic Actions of Programming Problem Solving with Chat-GPT",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Mining Epistemic Actions of Programming Problem Solving with Chat-GPT.pdf",
+    "PDF_Name": "Mining Epistemic Actions of Programming Problem Solving with Chat-GPT.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "Proceedings of the International Conference on Educational Data Mining"
+  },
+  {
+    "Title": "Re-Thinking Process Mining in the AI-Based Agents Era",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Re-Thinking Process Mining in the AI-Based Agents Era.pdf",
+    "PDF_Name": "Re-Thinking Process Mining in the AI-Based Agents Era.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Towards Large Language Model Architectures for Knowledge Acquisition and Strategy Synthesis",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Towards Large Language Model Architectures for Knowledge Acquisition and Strategy Synthesis.pdf",
+    "PDF_Name": "Towards Large Language Model Architectures for Knowledge Acquisition and Strategy Synthesis.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Why are my Pizzas late?",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Why are my Pizzas late.pdf",
+    "PDF_Name": "Why are my Pizzas late.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Automatic Generation of ABM Narratives Using Simulation Traces and LLM",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Automatic Generation of ABM Narratives Using Simulation Traces and LLM.pdf",
+    "PDF_Name": "Automatic Generation of ABM Narratives Using Simulation Traces and LLM.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "Building a Process-Modeling Tool using Agentic AI: An Experience Report on PM4Py-UCM",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Building a Process-Modeling Tool using Agentic AI An Experience Report on PM4Py-UCM.pdf",
+    "PDF_Name": "Building a Process-Modeling Tool using Agentic AI An Experience Report on PM4Py-UCM.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Evaluating LLM-Based Process Explanations Under Progressive Behavioral-Input Reduction",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Evaluating LLM-Based Process Explanations Under Progressive Behavioral-Input Reduction.pdf",
+    "PDF_Name": "Evaluating LLM-Based Process Explanations Under Progressive Behavioral-Input Reduction.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Evaluation of an Architecture for an LLM-Based Analytics System for Exploratory Process Mining",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "Extracting declarative constraints for process modeling from natural language descriptions with large language models",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/Extracting declarative constraints for process modeling from natural language descriptions with large language models.pdf",
+    "PDF_Name": "Extracting declarative constraints for process modeling from natural language descriptions with large language models.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "Decision Support Systems"
+  },
+  {
+    "Title": "FIDES: A Neuro-Symbolic Conversational Tool for Faithful Production Process Intelligence",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/FIDES A Neuro-Symbolic Conversational Tool for Faithful Production Process Intelligence.pdf",
+    "PDF_Name": "FIDES A Neuro-Symbolic Conversational Tool for Faithful Production Process Intelligence.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "M2-PALE: A Framework for Explaining Multi-Agent MCTS--Minimax Hybrids via Process Mining and LLMs",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C04/M2-PALE A Framework for Explaining Multi-Agent MCTS--Minimax Hybrids via Process Mining and LLMs.pdf",
+    "PDF_Name": "M2-PALE A Framework for Explaining Multi-Agent MCTS--Minimax Hybrids via Process Mining and LLMs.pdf",
+    "PDF_Location": "baseline/C04",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Transparent AI Feedback via Process-Aware Modeling: An Educational Middleware Approach",
+    "Cluster_ID": "C04",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "2026 2nd International Conference on Emerging and Intelligent Technologies and Systems, EITS 2026"
+  },
+  {
+    "Title": "A Local LLM Based Pipeline for Fusing Textual Error Reports and Event Logs for Process Mining",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Leveraging process mining and event log enrichment in European public procurement analysis: a case study",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/Leveraging process mining and event log enrichment in European public procurement analysis a case study.pdf",
+    "PDF_Name": "Leveraging process mining and event log enrichment in European public procurement analysis a case study.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "Computer Law and Security Review"
+  },
+  {
+    "Title": "LLM-Driven Event Log Generation from Forensic Cases: A Comparative Study of ChatGPT, Claude, and Gemini",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Proceedings - 2025 IEEE International Conference on Collaborative Advances in Software and Computing, CASCON 2025"
+  },
+  {
+    "Title": "Turning Dialogues Into Event Data: Lessons From GPT-Based Recognition of Nursing Actions",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/Turning Dialogues Into Event Data Lessons From GPT-Based Recognition of Nursing Actions.pdf",
+    "PDF_Name": "Turning Dialogues Into Event Data Lessons From GPT-Based Recognition of Nursing Actions.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "Journal of Biomedical Informatics"
+  },
+  {
+    "Title": "Zero-Shot Approaches for the Extraction of Event Logs from Medical Notes",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Social Network Mining from Natural Language Text and Event Logs for Compliance Deviation Detection",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)"
+  },
+  {
+    "Title": "Automated Event Log Generation from Unstructured Text Using Finetuned LLMs",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/Automated Event Log Generation from Unstructured Text Using Finetuned LLMs.pdf",
+    "PDF_Name": "Automated Event Log Generation from Unstructured Text Using Finetuned LLMs.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "From Prompt to Process: Event Log Extraction From Relational Databases Using Large Language Models",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/From Prompt to Process Event Log Extraction From Relational Databases Using Large Language Models.pdf",
+    "PDF_Name": "From Prompt to Process Event Log Extraction From Relational Databases Using Large Language Models.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "International Journal of Cooperative Information Systems"
+  },
+  {
+    "Title": "From Text to Process: Leveraging LLMs to Unveil Italian Lawmaking",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/From Text to Process Leveraging LLMs to Unveil Italian Lawmaking.pdf",
+    "PDF_Name": "From Text to Process Leveraging LLMs to Unveil Italian Lawmaking.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Legal process mining for the analysis of public procurement workflows",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/Legal process mining for the analysis of public procurement workflows.pdf",
+    "PDF_Name": "Legal process mining for the analysis of public procurement workflows.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "Computer Law and Security Review"
+  },
+  {
+    "Title": "Process mining between the lines: Extracting object-centric event logs from textual data",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/Process mining between the lines Extracting object-centric event logs from textual data.pdf",
+    "PDF_Name": "Process mining between the lines Extracting object-centric event logs from textual data.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "Information Systems"
+  },
+  {
+    "Title": "Augmenting Public Procurement Event Logs with Large Language Models: a Legal Process Mining Approach",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/Augmenting Public Procurement Event Logs with Large Language Models a Legal Process Mining Approach.pdf",
+    "PDF_Name": "Augmenting Public Procurement Event Logs with Large Language Models a Legal Process Mining Approach.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Event Log Extraction for Process Mining Using Large Language Models",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/Event Log Extraction for Process Mining Using Large Language Models.pdf",
+    "PDF_Name": "Event Log Extraction for Process Mining Using Large Language Models.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "From Words to Workflows: Extracting Object-Centric Event Logs from Textual Data",
+    "Cluster_ID": "C05",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C05/From Words to Workflows Extracting Object-Centric Event Logs from Textual Data.pdf",
+    "PDF_Name": "From Words to Workflows Extracting Object-Centric Event Logs from Textual Data.pdf",
+    "PDF_Location": "baseline/C05",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Detecting Undesired Process Behavior by Means of Retrieval Augmented Generation",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/Detecting Undesired Process Behavior by Means of Retrieval Augmented Generation.pdf",
+    "PDF_Name": "Detecting Undesired Process Behavior by Means of Retrieval Augmented Generation.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Explainable Object-Centric Anomaly Detection: the Role of Domain Knowledge",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/Explainable Object-Centric Anomaly Detection the Role of Domain Knowledge.pdf",
+    "PDF_Name": "Explainable Object-Centric Anomaly Detection the Role of Domain Knowledge.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "ProM-Ex: An Explainable Framework for Anomaly Detection in Process Mining Using Large Language Models",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "2024 IEEE 8th International Conference on Information and Communication Technology, CICT 2024"
+  },
+  {
+    "Title": "xSemAD: Explainable Semantic Anomaly Detection in Event Logs Using Sequence-to-Sequence Models",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/xSemAD Explainable Semantic Anomaly Detection in Event Logs Using Sequence-to-Sequence Models.pdf",
+    "PDF_Name": "xSemAD Explainable Semantic Anomaly Detection in Event Logs Using Sequence-to-Sequence Models.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "Intelligent Conformance Checking Approach for Emergency Process in Coal-Power Integrated Enterprises",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/Intelligent Conformance Checking Approach for Emergency Process in Coal-Power Integrated Enterprises.pdf",
+    "PDF_Name": "Intelligent Conformance Checking Approach for Emergency Process in Coal-Power Integrated Enterprises.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "Proceedings of 2026 International Conference on Artificial Intelligence and Control, CAIC 2026"
+  },
+  {
+    "Title": "MALL: A Mamba-Based Autoencoder Enhanced by an LLM for Multi-Perspective Business Process Anomaly Detection",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "PMAx: An Agentic Framework for AI-Driven Process Mining",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/PMAx An Agentic Framework for AI-Driven Process Mining.pdf",
+    "PDF_Name": "PMAx An Agentic Framework for AI-Driven Process Mining.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Towards Agentic AI for Event Log Data Quality Assessment",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "Domain Knowledge-Enhanced Process Mining for Anomaly Detection in Commercial Bank Business Processes",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/Domain Knowledge-Enhanced Process Mining for Anomaly Detection in Commercial Bank Business Processes.pdf",
+    "PDF_Name": "Domain Knowledge-Enhanced Process Mining for Anomaly Detection in Commercial Bank Business Processes.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "Systems"
+  },
+  {
+    "Title": "Large Language Models in a Local Environment for Generative AI-Based Automated Event Log Processing in Process Mining Techniques",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/Large Language Models in a Local Environment for Generative AI-Based Automated Event Log Processing in Process Mining Techniques.pdf",
+    "PDF_Name": "Large Language Models in a Local Environment for Generative AI-Based Automated Event Log Processing in Process Mining Techniques.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "Journal of Advances in Information Technology"
+  },
+  {
+    "Title": "Leveraging GPT-4o Efficiency for Detecting Rework Anomaly in Business Processes",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/Leveraging GPT-4o Efficiency for Detecting Rework Anomaly in Business Processes.pdf",
+    "PDF_Name": "Leveraging GPT-4o Efficiency for Detecting Rework Anomaly in Business Processes.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "2025 3rd International Conference on Foundation and Large Language Models, FLLM 2025"
+  },
+  {
+    "Title": "CSV-PM-LLM-Parsing: Automatic Ingestion of CSV Event Logs for Process Mining using LLMs",
+    "Cluster_ID": "C06",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C06/CSV-PM-LLM-Parsing Automatic Ingestion of CSV Event Logs for Process Mining using LLMs.pdf",
+    "PDF_Name": "CSV-PM-LLM-Parsing Automatic Ingestion of CSV Event Logs for Process Mining using LLMs.pdf",
+    "PDF_Location": "baseline/C06",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "From Discharge Letters to Process Traces with LLMs: A Human-in-the-Loop Pipeline",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C07/From Discharge Letters to Process Traces with LLMs A Human-in-the-Loop Pipeline.pdf",
+    "PDF_Name": "From Discharge Letters to Process Traces with LLMs A Human-in-the-Loop Pipeline.pdf",
+    "PDF_Location": "baseline/C07",
+    "Venue": "Studies in Health Technology and Informatics"
+  },
+  {
+    "Title": "LLM-Assisted Conformance Checking for Medical Processes",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Communications in Computer and Information Science"
+  },
+  {
+    "Title": "LLM-Orchestrated Conformance Checking in Stroke Care Without Computer-Interpretable Guidelines",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C07/LLM-Orchestrated Conformance Checking in Stroke Care Without Computer-Interpretable Guidelines.pdf",
+    "PDF_Name": "LLM-Orchestrated Conformance Checking in Stroke Care Without Computer-Interpretable Guidelines.pdf",
+    "PDF_Location": "baseline/C07",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "Multimodal Interpretable Feedback for Phlebotomy Training: A Conformance-Oriented Prototype with Time-Aligned Video and LLM-Based Reports",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "Lecture Notes in Business Information Processing"
+  },
+  {
+    "Title": "Multimodal predictive process monitoring and its application to explainable clinical pathways",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C07/Multimodal predictive process monitoring and its application to explainable clinical pathways.pdf",
+    "PDF_Name": "Multimodal predictive process monitoring and its application to explainable clinical pathways.pdf",
+    "PDF_Location": "baseline/C07",
+    "Venue": "Information Systems"
+  },
+  {
+    "Title": "Checking Medical Process Conformance by Exploiting LLMs",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C07/Checking Medical Process Conformance by Exploiting LLMs.pdf",
+    "PDF_Name": "Checking Medical Process Conformance by Exploiting LLMs.pdf",
+    "PDF_Location": "baseline/C07",
+    "Venue": "Applied Sciences (Switzerland)"
+  },
+  {
+    "Title": "Exploiting LLMs for Supporting Conformance Checking on Medical Processes",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C07/Exploiting LLMs for Supporting Conformance Checking on Medical Processes.pdf",
+    "PDF_Name": "Exploiting LLMs for Supporting Conformance Checking on Medical Processes.pdf",
+    "PDF_Location": "baseline/C07",
+    "Venue": "Lecture Notes in Computer Science"
+  },
+  {
+    "Title": "Surgery AI: Multimodal Process Mining and Mixed Reality for Real-time Surgical Conformance Checking and Guidance",
+    "Cluster_ID": "C07",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C07/Surgery AI Multimodal Process Mining and Mixed Reality for Real-time Surgical Conformance Checking and Guidance.pdf",
+    "PDF_Name": "Surgery AI Multimodal Process Mining and Mixed Reality for Real-time Surgical Conformance Checking and Guidance.pdf",
+    "PDF_Location": "baseline/C07",
+    "Venue": "CEUR Workshop Proceedings"
+  },
+  {
+    "Title": "Architecting software monitors for control-flow anomaly detection through large language models and conformance checking",
+    "Cluster_ID": "C08",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C08/Architecting software monitors for control-flow anomaly detection through large language models and conformance checking.pdf",
+    "PDF_Name": "Architecting software monitors for control-flow anomaly detection through large language models and conformance checking.pdf",
+    "PDF_Location": "baseline/C08",
+    "Venue": "Information and Software Technology"
+  },
+  {
+    "Title": "MCMAS: Causality-driven collaborative optimization in low-carbon industrial parks with large language models-empowered multi-agent systems",
+    "Cluster_ID": "C08",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C08/MCMAS Causality-driven collaborative optimization in low-carbon industrial parks with large language models-empowered multi-agent systems.pdf",
+    "PDF_Name": "MCMAS Causality-driven collaborative optimization in low-carbon industrial parks with large language models-empowered multi-agent systems.pdf",
+    "PDF_Location": "baseline/C08",
+    "Venue": "Journal of Manufacturing Systems"
+  },
+  {
+    "Title": "Performance Evaluation of LLMs for Generating and Enriching Application Behavioural Automata",
+    "Cluster_ID": "C08",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "NOT_FOUND",
+    "PDF_Path": null,
+    "PDF_Name": null,
+    "PDF_Location": null,
+    "Venue": "NOMS 2026-2026 IEEE Network Operations and Management Symposium"
+  },
+  {
+    "Title": "Trace2Policy: From Expert Behavior Traces to Self-Evolving Decision Agents",
+    "Cluster_ID": "C08",
+    "Screening_Decision": "Undecided",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C08/Trace2Policy From Expert Behavior Traces to Self-Evolving Decision Agents.pdf",
+    "PDF_Name": "Trace2Policy From Expert Behavior Traces to Self-Evolving Decision Agents.pdf",
+    "PDF_Location": "baseline/C08",
+    "Venue": "arXiv"
+  },
+  {
+    "Title": "CPN-Py: A Python-Based Tool for Modeling and Analyzing Colored Petri Nets",
+    "Cluster_ID": "C08",
+    "Screening_Decision": "Approved for full text",
+    "PDF_Status": "FOUND",
+    "PDF_Path": "/home/lucas/research/proc-mine/research/articles/baseline/C08/CPN-Py A Python-Based Tool for Modeling and Analyzing Colored Petri Nets.pdf",
+    "PDF_Name": "CPN-Py A Python-Based Tool for Modeling and Analyzing Colored Petri Nets.pdf",
+    "PDF_Location": "baseline/C08",
+    "Venue": "arXiv"
+  }
+]

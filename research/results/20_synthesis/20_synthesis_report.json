@@ -1,0 +1,290 @@
+{
+  "generated_on": "2026-11-22",
+  "source_files": [
+    "research/results/fulltext-triage/17_unified_triage_extraction.csv",
+    "research/results/fulltext-triage/17_triage_validation_report.json",
+    "research/results/fulltext-triage/c0X_triage_notes.md",
+    "new.txt"
+  ],
+  "scope": {
+    "records_screened_in_triage": 131,
+    "included_for_synthesis": 97,
+    "excluded_from_synthesis": 34
+  },
+  "checks": {
+    "totals": true,
+    "source_report": true,
+    "cluster_counts": true,
+    "vocab": true,
+    "new_value_counts": true,
+    "notes_markers": true,
+    "exclude_evidence_empty": true,
+    "all": true
+  },
+  "errors": [],
+  "warnings": [
+    "os marcadores das notas são contados no arquivo inteiro; as seções RQ2 repetem parte dos marcadores já registrados nas seções por artigo",
+    "a coluna Notes do CSV unificado preserva 112 marcadores congelados e não é usada como estado atual da taxonomia",
+    "new.txt:114 registra 99 estudos incluídos; o valor auditado é 97",
+    "C02_11 segue INCLUDE com gap pendente; nenhum dos 14 novos valores foi aplicado",
+    "C02_01 é o único FOUND/EXCLUDE e fica fora de todas as tabelas RQ1–RQ4"
+  ],
+  "counts": {
+    "records": 131,
+    "full_text_available": 98,
+    "no_pdf": 33,
+    "include": 97,
+    "exclude": 34,
+    "excluded_after_full_text": 1
+  },
+  "per_cluster_include": {
+    "C01": 22,
+    "C02": 19,
+    "C03": 14,
+    "C04": 13,
+    "C05": 10,
+    "C06": 9,
+    "C07": 6,
+    "C08": 4
+  },
+  "notes_markers": {
+    "gaps_total": 77,
+    "resolved_total": 104,
+    "per_paper_mapped_gaps": 63,
+    "per_paper_mapped_resolved": 53,
+    "per_file": {
+      "c01_triage_notes.md": {
+        "gaps": 32,
+        "resolved": 20
+      },
+      "c02_triage_notes.md": {
+        "gaps": 14,
+        "resolved": 14
+      },
+      "c03_triage_notes.md": {
+        "gaps": 10,
+        "resolved": 24
+      },
+      "c04_triage_notes.md": {
+        "gaps": 6,
+        "resolved": 14
+      },
+      "c05_triage_notes.md": {
+        "gaps": 0,
+        "resolved": 0
+      },
+      "c06_triage_notes.md": {
+        "gaps": 2,
+        "resolved": 8
+      },
+      "c07_triage_notes.md": {
+        "gaps": 6,
+        "resolved": 16
+      },
+      "c08_triage_notes.md": {
+        "gaps": 7,
+        "resolved": 8
+      }
+    },
+    "unified_csv_notes_status": "frozen pre-recode markers; not used as current state"
+  },
+  "taxonomy": {
+    "new_value_counts": {
+      "Tax_Task|Declarative Specification Translation": 2,
+      "Tax_Task|Fairness/Bias Assessment": 1,
+      "Tax_Role|Predictor/Forecaster": 4,
+      "Tax_Role|Formalizer/Planner": 5,
+      "Tax_Grounding|Ontology/Schema-grounded": 6,
+      "Tax_Grounding|Rule/SOP-grounded": 7,
+      "Tax_Deployment|Privacy/Data-sovereign": 2,
+      "Tax_Deployment|Cost/Latency-constrained": 2,
+      "Tax_Evaluation|Uncertainty/Confidence": 3,
+      "Tax_Evaluation|Secondary Study/Position Paper": 6,
+      "Tax_Architecture|NL→Declarative Specification": 6,
+      "Tax_Architecture|Symbolic/Compound Orchestration": 9,
+      "Tax_Artifact|Multimodal Artifacts": 7,
+      "Tax_Artifact|Normative Rules/Declarative Constraints": 8
+    },
+    "counts_by_dimension": {
+      "Tax_Task": {
+        "Anomaly Detection": 22,
+        "Conformance": 31,
+        "Declarative Specification Translation": 2,
+        "Discovery": 50,
+        "Fairness/Bias Assessment": 1,
+        "Log Extraction/Enrichment": 28,
+        "Performance": 24,
+        "Prediction": 19,
+        "Querying": 22,
+        "Recommendation": 24,
+        "Reporting": 27
+      },
+      "Tax_Role": {
+        "Agent": 18,
+        "Annotator": 39,
+        "Code Generator": 26,
+        "Formalizer/Planner": 5,
+        "Hypothesis Generator": 20,
+        "Interface": 32,
+        "Interpreter": 45,
+        "Predictor/Forecaster": 4,
+        "Query Generator": 12,
+        "Report Writer": 26
+      },
+      "Tax_Grounding": {
+        "Artifact-grounded": 81,
+        "Auditable": 50,
+        "Code-verified": 25,
+        "Human-verified": 43,
+        "Ontology/Schema-grounded": 6,
+        "Query-verified": 8,
+        "Rule/SOP-grounded": 7,
+        "Self-correcting": 13,
+        "Ungrounded": 3
+      },
+      "Tax_Deployment": {
+        "Auditable/Compliant": 7,
+        "Cloud/API": 50,
+        "Cost/Latency-constrained": 2,
+        "Enterprise": 16,
+        "High-stakes": 18,
+        "Local/Private": 18,
+        "Open-source": 41,
+        "Privacy/Data-sovereign": 2,
+        "Prototype": 85
+      },
+      "Tax_Evaluation": {
+        "Benchmark": 41,
+        "Case Study": 53,
+        "Examples": 43,
+        "Expert Review": 29,
+        "LLM-as-judge": 7,
+        "PM Metrics": 51,
+        "Secondary Study/Position Paper": 6,
+        "Text Quality": 13,
+        "Uncertainty/Confidence": 3,
+        "User Study": 11
+      },
+      "Tax_Architecture": {
+        "Abstraction-based": 28,
+        "Fine-tuning": 18,
+        "Human-in-the-loop": 28,
+        "Multi-agent": 11,
+        "NL→Code": 14,
+        "NL→Declarative Specification": 6,
+        "NL→SQL": 7,
+        "Prompt-only": 70,
+        "RAG": 20,
+        "Symbolic/Compound Orchestration": 9,
+        "Tool-augmented": 54
+      },
+      "Tax_Artifact": {
+        "DFGs": 23,
+        "Event Logs": 88,
+        "Metadata": 60,
+        "Multimodal Artifacts": 7,
+        "Normative Rules/Declarative Constraints": 8,
+        "OCEL": 11,
+        "Process Models": 57,
+        "Reports": 29,
+        "Variants": 17,
+        "Visualizations": 33
+      }
+    }
+  },
+  "field_fill_rates": {
+    "rq1": {
+      "Year": {
+        "filled": 97,
+        "total": 97
+      },
+      "Venue": {
+        "filled": 97,
+        "total": 97
+      },
+      "PM_Task": {
+        "filled": 97,
+        "total": 97
+      },
+      "Data_Domain": {
+        "filled": 97,
+        "total": 97
+      },
+      "Datasets": {
+        "filled": 96,
+        "total": 97
+      },
+      "RQ1_Evidence": {
+        "filled": 97,
+        "total": 97
+      },
+      "Evidence_Locator": {
+        "filled": 97,
+        "total": 97
+      }
+    },
+    "rq3": {
+      "Datasets": {
+        "filled": 96,
+        "total": 97
+      },
+      "Evaluation_Metrics": {
+        "filled": 95,
+        "total": 97
+      },
+      "Baseline_Comparison": {
+        "filled": 95,
+        "total": 97
+      },
+      "Tax_Evaluation": {
+        "filled": 96,
+        "total": 97
+      },
+      "RQ3_Evidence": {
+        "filled": 92,
+        "total": 97
+      },
+      "Evidence_Locator": {
+        "filled": 97,
+        "total": 97
+      },
+      "Figure_Refs": {
+        "filled": 95,
+        "total": 97
+      }
+    },
+    "rq4": {
+      "Challenges_Limitations": {
+        "filled": 97,
+        "total": 97
+      },
+      "RQ4_Evidence": {
+        "filled": 97,
+        "total": 97
+      },
+      "Reliability_Aspects": {
+        "filled": 97,
+        "total": 97
+      },
+      "Evidence_Locator": {
+        "filled": 97,
+        "total": 97
+      }
+    }
+  },
+  "table_rows": {
+    "20_rq1_evidence.csv": 97,
+    "20_rq1_counts.csv": 196,
+    "20_rq2_taxonomy_matrix.csv": 97,
+    "20_rq2_taxonomy_counts.csv": 70,
+    "20_rq3_evidence.csv": 97,
+    "20_rq3_evaluation_counts.csv": 10,
+    "20_rq4_evidence.csv": 97
+  },
+  "caveats": [
+    "C02_11: INCLUDE, PDF corrigido, gap de taxonomia ainda pendente",
+    "C02_01: único FOUND/EXCLUDE, fora das tabelas RQ1–RQ4",
+    "C01_15 e C02_04: EXCLUDE por full text indisponível",
+    "C05 conserva IDs legados C05_10–C05_23"
+  ]
+}

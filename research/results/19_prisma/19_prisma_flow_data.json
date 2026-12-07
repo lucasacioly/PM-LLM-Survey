@@ -1,0 +1,54 @@
+{
+  "generated_on": "2026-11-22",
+  "identification": {
+    "by_source": {
+      "Scopus": 159,
+      "Web of Science": 70,
+      "IEEE Xplore": 51,
+      "arXiv": 48,
+      "Springer Nature": 16,
+      "ACM DL": 9
+    },
+    "total": 353,
+    "duplicates_removed": 149,
+    "after_deduplication": 204
+  },
+  "screening": {
+    "book_chapters_removed": 4,
+    "records_screened": 200,
+    "records_excluded": 69,
+    "exclusion_buckets": {
+      "No PM component": 23,
+      "No LLM/generative component": 4,
+      "LLM as object of study (not applied to PM)": 16,
+      "Other/out of scope": 26
+    },
+    "reports_sought": 131,
+    "approved": 84,
+    "undecided": 47,
+    "reports_not_retrieved": 33
+  },
+  "eligibility": {
+    "reports_assessed": 98,
+    "reports_excluded": 1,
+    "exclusion_reason": "C02_01: event-log-native model, not LLM+PM"
+  },
+  "included": 97,
+  "checks": {
+    "identified_minus_duplicates": true,
+    "after_dedup_minus_book_chapters": true,
+    "title_abstract_partition": true,
+    "sought_matches_clusters": true,
+    "missing_ids_count": true,
+    "assessed_matches_full_text": true,
+    "final_partition": true,
+    "excluded_partition": true
+  },
+  "sources": [
+    "research/results/15_finais/decision_report.json",
+    "research/results/15_finais/03_rejected.csv",
+    "research/results/16_clusters/16_cluster_report.json",
+    "research/results/fulltext-triage/17_triage_validation_report.json",
+    "research/results/fulltext-triage/17_missing_pdfs_final.txt"
+  ]
+}
