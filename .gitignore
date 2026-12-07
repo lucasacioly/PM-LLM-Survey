@@ -221,7 +221,10 @@ __marimo__/
 
 # Project specifics
 research/data/
-research/docs/
+research/articles/graphify-out/
+research/results/fulltext-triage/figures/
+research/results/fulltext-triage/text/
+research/results/fulltext-triage/quarantine/
 *.pdf
 *.spl
 *.zip

@@ -1,0 +1,144 @@
+
+# Preliminary Taxonomy of LLM-Enhanced Process Mining
+
+
+
+* **LLM-Enhanced Process Mining*
+
+
+
+### Task (*what is addressed?*)
+
+* Querying
+* Discovery
+* Conformance
+* Performance
+* Anomaly Detection
+* Prediction
+* Recommendation
+* Reporting
+* Log Extraction/Enrichment
+* Declarative Specification Translation
+* Fairness/Bias Assessment
+
+
+
+### Role (*what does the LLM do?*)
+
+* Interface
+* Interpreter
+* Annotator
+* Query Generator
+* Code Generator
+* Hypothesis Generator
+* Report Writer
+* Agent
+* Predictor/Forecaster
+* Formalizer/Planner
+
+
+
+### Grounding (*how is reliability ensured?*)
+
+* Ungrounded
+* Artifact-grounded
+* Query-verified
+* Code-verified
+* Human-verified
+* Self-correcting
+* Auditable
+* Ontology/Schema-grounded
+* Rule/SOP-grounded
+
+
+
+### Deployment (*where is it used?*)
+
+* Prototype
+* Open-source
+* Enterprise
+* Cloud/API
+* Local/Private
+* High-stakes
+* Auditable/Compliant
+* Privacy/Data-sovereign
+* Cost/Latency-constrained
+
+
+
+### Evaluation (*how is it assessed?*)
+
+* Examples
+* Case Study
+* Benchmark
+* Expert Review
+* User Study
+* PM Metrics
+* Text Quality
+* LLM-as-judge
+* Uncertainty/Confidence
+* Secondary Study/Position Paper
+
+
+
+### Architecture (*how is it integrated?*)
+
+* Prompt-only
+* Abstraction-based
+* NL→SQL
+* NL→Code
+* RAG
+* Tool-augmented
+* Multi-agent
+* Human-in-the-loop
+* Fine-tuning
+* NL→Declarative Specification
+* Symbolic/Compound Orchestration
+
+
+### Artifact (*what is represented?*)
+
+* Event Logs
+* Metadata
+* Variants
+* DFGs
+* Process Models
+* OCEL
+* Visualizations
+* Reports
+* Multimodal Artifacts
+* Normative Rules/Declarative Constraints
+
+### Valores observados na triagem de full text (2026-11-22)
+
+Valores efetivamente usados nos 99 estudos incluídos estão consolidados em
+`research/results/fulltext-triage/17_unified_triage_extraction.csv` e
+resumidos por cluster em `research/docs/5-full-text-triage.md`.
+
+### Decisão sobre os gaps de taxonomia (2026-11-22)
+
+A auditoria dos 113 marcadores `TAXONOMY GAP:` (84 estudos incluídos na triagem original)
+levou à incorporação de 14 valores ao vocabulário controlado acima, dois por dimensão:
+`Declarative Specification Translation` e `Fairness/Bias Assessment` (Task);
+`Predictor/Forecaster` e `Formalizer/Planner` (Role);
+`Ontology/Schema-grounded` e `Rule/SOP-grounded` (Grounding);
+`Privacy/Data-sovereign` e `Cost/Latency-constrained` (Deployment);
+`Uncertainty/Confidence` e `Secondary Study/Position Paper` (Evaluation);
+`NL→Declarative Specification` e `Symbolic/Compound Orchestration` (Architecture);
+`Multimodal Artifacts` e `Normative Rules/Declarative Constraints` (Artifact).
+
+O mapa explícito por Paper_ID está em `research/scripts/s18_apply_taxonomy_recode.py` e a
+auditoria de cada recodificação em
+`research/results/fulltext-triage/17_taxonomy_recode_audit.csv`. Os valores foram apenas
+acrescentados às células `Tax_*` dos 8 CSVs por cluster, e somente em registros
+`INCLUDE`; `17_unified_triage_extraction.csv` é derivado e não foi editado diretamente.
+
+Os demais gaps permanecem como pendências nas notas (`TAXONOMY GAP:`), por frequência
+insuficiente ou por serem melhor representados por combinações do vocabulário atual:
+`Retriever/Ranker` e `Knowledge Provider` (Role), `Graph-constrained RAG` e arquiteturas
+multimodais (Architecture), verificação em sandbox, runtime verification e
+cross-modal grounding (Grounding/Task), UX e métricas específicas de avaliação
+(Evaluation), simulação/what-if, logs de simulação, ontologias como artefato e Petri
+nets orientadas a dados (Task/Artifact). O gap sobre `Auditable/Compliant` era
+obsoleto: o valor já constava em Deployment e já era usado em C08_01–C08_03.
+
