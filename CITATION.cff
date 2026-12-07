@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "Large Language Models in Process Mining: A Systematic Review, Taxonomy and Research Agenda"
+abstract: >-
+  Replication package and manuscript sources for a systematic literature review on
+  large language models in process mining. It includes the search exports, screening
+  and full-text triage tables, clustering, PRISMA flow, RQ synthesis tables, taxonomy
+  vocabulary, and the scripts that reproduce each stage.
+authors:
+  - family-names: Acioly
+    given-names: Lucas
+    email: lucasacioly@outlook.com
+    affiliation: "TODO: institution / department"
+version: 1.0.0
+date-released: 2026-12-07
+url: "https://github.com/lucasacioly/PM-LLM-Survey"
+repository-code: "https://github.com/lucasacioly/PM-LLM-Survey"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - large language models
+  - process mining
+  - systematic literature review
+  - taxonomy
+  - PRISMA
