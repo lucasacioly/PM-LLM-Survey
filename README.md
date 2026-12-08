@@ -12,11 +12,10 @@ included after deduplication, title/abstract screening, and full-text assessment
 
 ```
 research/
-  scripts/        Reproducible pipeline (stages s01–s23)
+  scripts/        Reproducible pipeline (stages s01–s22)
   results/        Derived artifacts: screening, clustering, PRISMA, synthesis, narrative
   docs/           Protocol, search strategy, screening and taxonomy notes
   sources/        Bibliographic exports and PDF metadata per database
-  manuscripts/    Generated elsarticle manuscript sources
   articles/       PDF inventory (raw PDFs are not redistributed)
 survey/           Elsevier CAS manuscript (git submodule)
 core/             Templates and review frameworks
@@ -49,7 +48,7 @@ pip install -r requirements.txt
 ```
 
 The pipeline is organized as numbered stages under `research/scripts/`
-(`s01_…` through `s23_…`). Later stages consume the CSV/JSON artifacts produced by
+(`s01_…` through `s22_…`). Later stages consume the CSV/JSON artifacts produced by
 earlier stages under `research/results/`. PDF acquisition (`s04`) and embedding-based
 steps require network access and the corresponding source exports under
 `research/sources/`.
@@ -69,7 +68,8 @@ The manuscript is built from `survey/` with the Elsevier CAS class:
 cd survey && make
 ```
 
-A generated `elsarticle` version is available under `research/manuscripts/`.
+The `.tex` files in `survey/` are the only source of the manuscript text. They are
+edited by hand; no script generates or overwrites them.
 
 ## Citation
 

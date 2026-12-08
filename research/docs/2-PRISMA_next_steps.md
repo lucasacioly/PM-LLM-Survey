@@ -5,9 +5,8 @@
 > **Status (novembro/2026)**: triagem de título/resumo, triagem de full text e
 > extração de dados de triagem concluídas. Foram lidos 98 PDFs dos 131
 > registros: 97 estudos incluídos e 34 excluídos (33 sem PDF + 1 por escopo).
-> A taxonomia RQ2, o diagrama PRISMA visual, a síntese RQ1–RQ4 e os manuscritos
-> nos dois formatos (elsarticle e Elsevier CAS `cas-sc`) foram concluídos;
-> restam dados de autores/afiliações e o Related Work decidido como TODO.
+> A taxonomia RQ2, o diagrama PRISMA visual e a síntese RQ1–RQ4 foram concluídos.
+> O manuscrito é mantido à mão em `survey/` (nenhum script o gera).
 
 ---
 
@@ -123,7 +122,7 @@ podem começar com dígito.
 | 20 | `s20_build_rq_synthesis_tables.py` | `results/20_synthesis/20_*` — tabelas auditáveis RQ1–RQ4 para 97 INCLUDE + relatório de verificações |
 | 21 | — | `results/21_narrative/21_rq1_rq4_outline.md` e `21_results_discussion_draft.md` — outline e prosa Results/Discussion |
 | 22 | `s22_build_manuscript_draft.py` | `results/21_narrative/21_bibliography.bib`, `21_id_to_bibkey.csv`, `21_results_discussion.tex` — bibliografia e fragmento LaTeX |
-| 23 | `s23_build_full_manuscript.py` + `paper_content.py` | `manuscripts/elsevier_survey.tex`, `23_manuscript_build_report.json` e `survey/` completo — manuscritos elsarticle e Elsevier CAS gerados de uma fonte compartilhada |
+| 23 | — (gerador removido em 2026-12-08) | o manuscrito em `survey/` é editado à mão |
 
 Os passos 7→8→9→10→11→12 encadeiam pelos próprios defaults: cada script lê a
 saída numerada do anterior sem precisar de argumento. Passos 2–5 são executados
@@ -173,17 +172,9 @@ ver aviso no próprio arquivo).
 4. **Síntese narrativa e escrita — concluída em 2026-11-22** — outline e prosa
    Results/Discussion em `results/21_narrative/`, com 34 `Paper_IDs` mapeados
    para bibliografia e fragmento LaTeX gerado na etapa 22.
-5. **Manuscrito elsarticle completo — atualizado em 2026-11-24** —
-   `research/manuscripts/elsevier_survey.tex` integra frontmatter, Introduction,
-   Related Work como placeholder decidido, Research Design com PRISMA e tabelas
-   auditadas, Findings em quatro seções RQ1–RQ4, Discussion, Conclusion,
-   apêndices e bibliografia com 38 entradas. PDF: 27 páginas, 0 erros. O template
-   `core/templates/elsevier/elsevier.tex` permanece intacto.
-6. **Manuscrito Elsevier CAS completo — concluído em 2026-11-24** — `survey/`
-   contém `main.tex`, frontmatter, Introduction, Research Design, Findings,
-   Discussion, Conclusion, apêndices ativos e `references.bib` com as mesmas 38
-   entradas. PDF: 15 páginas, 0 erros. Abstract com 235 palavras, 5 highlights
-   (69–71 caracteres) e 8 keywords.
+5. **Manuscrito — mantido à mão em `survey/`** — o gerador da etapa 23 e a cópia
+   elsarticle foram removidos em 2026-12-08 (ver o registro de decisões); compilar
+   com `cd survey && make`.
 
 > Os 33 registros sem PDF permanecem excluídos por indisponibilidade de full
 > text; a lista final está em
@@ -226,14 +217,7 @@ ver aviso no próprio arquivo).
     `21_results_discussion.tex`, `21_bibliography.bib`, `21_id_to_bibkey.csv`,
     `21_manuscript_build_report.json`)
     → prosa e artefatos LaTeX derivados das tabelas 20_*
-  - **Manuscritos completos**: `research/manuscripts/`
-    (`elsevier_survey.tex`, `elsevier_survey.pdf`,
-    `23_manuscript_build_report.json`) e `survey/`
-    (`main.tex`, `main.pdf`, capítulos, tabelas, figuras, apêndices,
-    `references.bib`)
-    → formatos elsarticle e Elsevier CAS gerados por `s23` a partir de
-    `research/scripts/paper_content.py`, sem editar
-    `core/templates/elsevier/elsevier.tex`
+  - **Manuscrito**: `survey/`, editado à mão (`cd survey && make`)
 
 
 - **PDFs**: `research/articles/baseline/` (258 arquivos, 474 MB; 62 pertencem
@@ -276,3 +260,4 @@ ver aviso no próprio arquivo).
 | 2026-11-24 | **Rebuild elsarticle final**: `elsevier_survey.pdf` regerado com 25 páginas, 0 erros e 0 citações/referências/labels indefinidos; `23_manuscript_build_report.json` passou a registrar status/páginas reais dos dois formatos |
 | 2026-11-24 | **Revisão de redação em both formats**: [1] (`yeshchenko2024survey`) movido para a frase sobre a abertura típica de surveys da revista; RQ2–RQ4 reescritas na redação fornecida e replicadas na introdução; 3.1 ganhou o objetivo do survey; 3.3 ganhou definições de LLM/foundation model e regras IC2/EC6; 3.4 ganhou os blocos Screening, Full-text retrieval and assessment, Results e Amendments to the protocol com os números auditados |
 | 2026-11-24 | **Rebuild após revisão de redação**: elsarticle com 27 páginas e CAS com 15 páginas, ambos com 0 erros e 0 citações/referências/labels indefinidos |
+| 2026-12-08 | **Etapa 23 removida**: `s23_build_full_manuscript.py`, `paper_content.py` e `research/manuscripts/` saíram do repositório. O manuscrito é editado à mão em `survey/`; o gerador guardava o texto do primeiro rascunho e o gravava por cima, o que descartaria as revisões posteriores. Não recriar nem restaurar o gerador |

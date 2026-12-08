@@ -155,11 +155,7 @@ python research/scripts/s19_build_prisma_figure.py
 python research/scripts/s20_build_rq_synthesis_tables.py --check-only
 python research/scripts/s20_build_rq_synthesis_tables.py
 python research/scripts/s22_build_manuscript_draft.py
-python research/scripts/s23_build_full_manuscript.py
 ```
-
-`paper_content.py` é o módulo de conteúdo compartilhado usado por `s23` para
-gerar elsarticle e Elsevier CAS sem divergência de texto.
 
 O `s17` reconcilia os 8 CSVs com `research/results/16_clusters/16_clustered.csv`,
 valida esquema de 36 colunas, IDs, `PDF_Status`, `Include_Exclude`, justificativas de
@@ -173,11 +169,7 @@ SVG, TeX/PDF, PNG, JSON de contagens e CSV com os motivos das 69 exclusões. O
 totais, clusters, vocabulário RQ2, os 14 novos valores, os marcadores curados
 (77 gaps / 104 resolved) e a ausência de evidência RQ em registros EXCLUDE. O
 `s22` transforma o rascunho narrativo em fragmento LaTeX, substitui `Paper_IDs`
-por `\citep{}` e gera bibliografia e mapeamento determinístico ID→chave. O `s23`
-integra esse fragmento em `research/manuscripts/elsevier_survey.tex` e em
-`survey/`, converte a tabela de agenda de Markdown para LaTeX, reconstrói o
-Research Design com PRISMA e tabelas auditadas, e registra validações em
-`23_manuscript_build_report.json`.
+por `\citep{}` e gera bibliografia e mapeamento determinístico ID→chave.
 
 ## 10. Diagrama PRISMA visual (etapa 19)
 
@@ -240,27 +232,16 @@ compilação de sintaxe foi validada primeiro com `article` + `natbib` e stub de
 `booktabs`, e depois com `elsarticle` real após instalação dos pacotes na árvore
 TeX do usuário. Nenhuma edição foi feita em `core/templates/`.
 
-## 13. Manuscritos completos (etapa 23)
+## 13. Manuscrito (a etapa 23 foi removida)
 
-`research/scripts/s23_build_full_manuscript.py` gera os dois formatos a partir
-de `research/scripts/paper_content.py`. O artefato elsarticle é
-`research/manuscripts/elsevier_survey.tex`; o artefato Elsevier CAS é
-`survey/main.tex` com capítulos, tabelas, figuras, apêndices e
-`survey/references.bib`. Ambos contêm título em inglês, abstract de 235
-palavras, 5 highlights (69–71 caracteres), 8 keywords, Introduction replicada,
-Related Work como TODO por decisão explícita, Research Design no modelo do
-survey com PRISMA e tabelas auditadas, Findings em quatro seções semânticas
-RQ1–RQ4, Discussion, Conclusion, apêndices de exclusões/IDs C05, declarações em
-TODO e bibliografia unificada com 38 entradas.
-
-`23_manuscript_build_report.json` registra 38 chaves `\citep{}` todas presentes
-na bibliografia, nenhuma pipe table residual, 14 mapeamentos C05 e compilações
-reais: elsarticle com 27 páginas e CAS (`cas-sc`) com 15 páginas, ambos com 0
-erros e 0 citações/referências/labels indefinidos. Para reproduzir:
+O texto do artigo é mantido à mão em `survey/`, nos próprios arquivos `.tex`. O
+gerador `s23_build_full_manuscript.py`, o módulo `paper_content.py` e a cópia
+elsarticle em `research/manuscripts/` foram removidos em 2026-12-08: guardavam o
+texto do primeiro rascunho e o gravavam por cima de `survey/`, o que descartaria
+as revisões posteriores. Não recriar o gerador. Para compilar:
 
 ```bash
-cd research/manuscripts && pdflatex -interaction=nonstopmode -halt-on-error elsevier_survey.tex && bibtex elsevier_survey && pdflatex -interaction=nonstopmode -halt-on-error elsevier_survey.tex && pdflatex -interaction=nonstopmode -halt-on-error elsevier_survey.tex
-cd survey && pdflatex -interaction=nonstopmode -halt-on-error main.tex && bibtex main && pdflatex -interaction=nonstopmode -halt-on-error main.tex && pdflatex -interaction=nonstopmode -halt-on-error main.tex
+cd survey && make
 ```
 
 Os arquivos `elsarticle`, `elsarticle-harv.bst`, `booktabs`, `pdftexcmds`,
